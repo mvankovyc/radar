@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC FIXTURE: invented items (Google Research Blog structure). -->
+<rss version="2.0"><channel>
+  <title>The latest research from Google</title><link>https://research.google/blog/</link><description>fixture</description>
+  <item><title>[Synthetic] Evaluating LLM agents with simulated users</title>
+    <description><![CDATA[<p>We describe an evaluation framework for LLM agents that uses simulated users to test multi-turn tool use.</p>]]></description>
+    <link>https://research.google/blog/synthetic-simulated-user-evals/</link><guid>https://research.google/blog/synthetic-simulated-user-evals/</guid>
+    <category>Machine Intelligence</category><pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate></item>
+  <item><title>[Synthetic] Mapping coral reefs from orbit</title>
+    <description><![CDATA[<p>An earth-observation study of coral reef health.</p>]]></description>
+    <link>https://research.google/blog/synthetic-coral-reefs/</link><guid>https://research.google/blog/synthetic-coral-reefs/</guid>
+    <category>Earth AI</category><pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate></item>
+  <item><title>[Synthetic] An older post outside the window</title>
+    <description><![CDATA[<p>Old.</p>]]></description>
+    <link>https://research.google/blog/synthetic-old/</link><guid>https://research.google/blog/synthetic-old/</guid>
+    <pubDate>Mon, 02 Nov 2026 15:00:00 +0000</pubDate></item>
+</channel></rss>

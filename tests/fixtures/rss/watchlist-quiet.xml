@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC FIXTURE: a valid feed whose only entry is outside every collection window (a quiet blog). -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>[Synthetic] Quiet researcher blog</title>
+  <id>urn:synthetic:watchlist-quiet</id>
+  <updated>2025-01-16T00:00:00Z</updated>
+  <entry>
+    <title>[Synthetic] An older post about evaluating LLM applications</title>
+    <id>urn:synthetic:watchlist-quiet:1</id>
+    <link rel="alternate" href="https://example.invalid/quiet-post"/>
+    <published>2025-01-16T00:00:00Z</published>
+    <updated>2025-01-16T00:00:00Z</updated>
+    <summary>Synthetic fixture entry, deliberately old.</summary>
+  </entry>
+</feed>

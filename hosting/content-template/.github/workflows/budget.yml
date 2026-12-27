@@ -1,0 +1,116 @@
+# Budget review on the hosted database: the same actions and checks as `radar budget` (mark an
+# overage reviewed, settle an uncertain reservation). Started by hand, from a browser or the GitHub
+# app; the ledger id comes from the phone app's Configuration screen. No model calls, no cost.
+name: Budget review
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'review = overage checked, release the halt; settle = uncertain call, with the cost; not-billed = uncertain call that was not billed'
+        type: choice
+        options: [review, settle, not-billed]
+      ledger_id:
+        description: 'Ledger id (from the Configuration screen)'
+        type: string
+        required: true
+      cost:
+        description: 'settle only: the cost on the OpenAI usage page, in USD (e.g. 0.0012)'
+        type: string
+        required: false
+      note:
+        description: 'What you checked or fixed (3 to 500 characters)'
+        type: string
+        required: true
+      confirm:
+        description: 'I have checked the cause / the provider usage page'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: radar
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    env:
+      ACTION: ${{ inputs.action }}
+      LEDGER_ID: ${{ inputs.ledger_id }}
+      COST: ${{ inputs.cost }}
+      NOTE: ${{ inputs.note }}
+      CONFIRM: ${{ inputs.confirm }}
+      RADAR_REPO: ${{ vars.RADAR_REPO }}
+      RADAR_REF: ${{ vars.RADAR_REF }}
+    steps:
+      - name: Check inputs
+        run: |
+          set -eu
+          [ "$CONFIRM" = true ] || { echo "tick the confirmation box"; exit 1; }
+          case "$ACTION" in review|settle|not-billed) ;; *) echo "unknown action"; exit 1;; esac
+          printf '%s' "$LEDGER_ID" | grep -Eq '^[A-Za-z0-9_.:-]{1,200}$' || { echo "ledger id looks wrong"; exit 1; }
+          if [ "$ACTION" = settle ]; then printf '%s' "$COST" | grep -Eq '^[0-9]{1,6}(\.[0-9]{1,6})?$' || { echo "cost must be a USD amount"; exit 1; }; fi
+          printf '%s' "$RADAR_REPO" | grep -Eq '^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$' || { echo "set the repository variable RADAR_REPO"; exit 1; }
+          printf '%s' "$RADAR_REF" | grep -Eq '^[0-9a-f]{40}$' || { echo "set the repository variable RADAR_REF to a full commit"; exit 1; }
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: content
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: state
+          path: state
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ vars.RADAR_REPO }}
+          ref: ${{ vars.RADAR_REF }}
+          path: radar
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: radar/package-lock.json
+
+      - name: Apply the budget action
+        working-directory: radar
+        env:
+          RADAR_CONFIG_DIR: ${{ github.workspace }}/content/config
+          RADAR_DB_PATH: ${{ runner.temp }}/radar.db
+          RADAR_REPORTS_DIR: ${{ github.workspace }}/content/reports
+        run: |
+          set -eu
+          npm ci --no-audit --no-fund
+          old=$(git -C "$GITHUB_WORKSPACE/state" rev-parse HEAD)
+          npm run radar -- state:pull --from "$GITHUB_WORKSPACE/state"
+          case "$ACTION" in
+            review) npm run radar -- budget --review "$LEDGER_ID" --note "$NOTE" ;;
+            settle) npm run radar -- budget --settle "$LEDGER_ID" --cost "$COST" --note "$NOTE" ;;
+            not-billed) npm run radar -- budget --settle "$LEDGER_ID" --not-billed --note "$NOTE" ;;
+          esac
+          npm run radar -- export --out "$GITHUB_WORKSPACE/content/site-data"
+          npm run radar -- state:push --to "$GITHUB_WORKSPACE/state"
+          cd "$GITHUB_WORKSPACE/state"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan next
+          git add -A
+          git commit -q -m "state: budget $ACTION"
+          git push --force-with-lease="state:$old" origin next:state
+          cd "$GITHUB_WORKSPACE/content"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site-data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "radar: budget $ACTION"
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 5))
+            git pull --rebase origin main
+          done
+          echo "push failed after 5 attempts"; exit 1

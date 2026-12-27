@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "sunday-lab-report-v1",
+  "reportId": "report_acec3f1d-b184-41c8-949d-694267c3b528",
+  "workflowId": "sunday-lab",
+  "runId": "run_befc78d0-8493-4c52-bc40-bb6f8c35f757",
+  "revision": 1,
+  "generatedAt": "2026-12-20T06:00:00.000Z",
+  "slotDate": "2026-12-27",
+  "timezone": "Europe/Prague",
+  "status": "published",
+  "statusReason": null,
+  "llm": {
+    "provider": "mock",
+    "synthetic": true,
+    "models": {
+      "lab-designer": "mock-model",
+      "fact-checker": "mock-model"
+    }
+  },
+  "input": {
+    "workflowId": "weekly-intelligence",
+    "reportId": "report_33bb338c-7bfe-4afe-a2ba-64e723d74b02",
+    "slotDate": "2026-12-26",
+    "note": null
+  },
+  "candidates": [
+    {
+      "ref": "k1",
+      "title": "Recurring work on Agentic AI and orchestration",
+      "rationale": "Study the cited items behind \"Recurring work on Agentic AI and orchestration\" and compare their evaluation setups.",
+      "source": "weekly-intelligence",
+      "itemIds": [
+        "item_09d2a2cb-d9f5-471d-bd69-7b5554f8a550",
+        "item_2aeee18e-e84c-42a7-9a82-934c6496a484",
+        "item_859dcce1-f9d8-42b4-ad9e-7cc308a0c529"
+      ],
+      "verifiedClaims": 5,
+      "offered": true,
+      "chosen": true,
+      "excludedReason": null
+    },
+    {
+      "ref": "k2",
+      "title": "Recurring work on AI-assisted software development",
+      "rationale": "Study the cited items behind \"Recurring work on AI-assisted software development\" and compare their evaluation setups.",
+      "source": "weekly-intelligence",
+      "itemIds": [
+        "item_1def72a0-3db6-447f-9e55-3044a8c08566",
+        "item_ea5f8a4d-9793-46cf-aee7-0801605bc89f",
+        "item_ba4ac075-0359-4972-9605-41565641802e"
+      ],
+      "verifiedClaims": 3,
+      "offered": true,
+      "chosen": false,
+      "excludedReason": null
+    },
+    {
+      "ref": "k3",
+      "title": "Recurring work on Context engineering",
+      "rationale": "Study the cited items behind \"Recurring work on Context engineering\" and compare their evaluation setups.",
+      "source": "weekly-intelligence",
+      "itemIds": [
+        "item_35c0c075-b183-46e4-94f4-2ca72e7f1b32",
+        "item_baa5c43e-d1ce-4bc1-bc2f-52329d1764e7"
+      ],
+      "verifiedClaims": 2,
+      "offered": false,
+      "chosen": false,
+      "excludedReason": "beyond the 3 candidates offered"
+    },
+    {
+      "ref": "k4",
+      "title": "[Synthetic] Evaluating LLM Agents with Deterministic Replay Harnesses",
+      "rationale": "Paper studied in the Wednesday deep dive of 2026-12-23.",
+      "source": "wednesday-deep-dive",
+      "itemIds": [
+        "item_09d2a2cb-d9f5-471d-bd69-7b5554f8a550"
+      ],
+      "verifiedClaims": 5,
+      "offered": true,
+      "chosen": false,
+      "excludedReason": null
+    }
+  ],
+  "lab": {
+    "labId": "lab_4b128baf-42eb-4350-9b50-b596a46f11e1",
+    "title": "Build a fixture-driven check for an LLM feature",
+    "summary": "Write a small Vitest harness that scores a mock model's answers against labelled fixtures, using the idea in \"Recurring work on Agentic AI and orchestration\" as the scenario.",
+    "progressStatus": "not_started",
+    "totalMinutes": 55,
+    "objectives": [
+      "Turn a research idea into a deterministic, fixture-driven test",
+      "Define a metric and an acceptance threshold before running anything"
+    ],
+    "prerequisites": [
+      "A TypeScript project with Vitest (npm test works)"
+    ],
+    "setup": [
+      "Create src/check.ts, tests/check.test.ts and a fixtures folder"
+    ],
+    "steps": [
+      {
+        "title": "Read the fixture",
+        "minutes": 10,
+        "instructions": "Load fixture-1.json with node:fs and type each case as { input: string; expected: string }."
+      },
+      {
+        "title": "Write a mock model",
+        "minutes": 10,
+        "instructions": "Write a function that returns a canned answer per input, including one wrong answer on purpose."
+      },
+      {
+        "title": "Score the answers",
+        "minutes": 20,
+        "instructions": "Compute the share of cases whose answer equals the expected label and list the failing case names."
+      },
+      {
+        "title": "Assert the threshold",
+        "minutes": 15,
+        "instructions": "In a Vitest test, assert the accuracy against the target and that the deliberately wrong case is reported."
+      }
+    ],
+    "fixtures": [
+      {
+        "fileName": "fixture-1.json",
+        "label": "cases",
+        "format": "json",
+        "description": "Four labelled cases (synthetic)",
+        "content": "[{\"name\":\"a\",\"input\":\"case a\",\"expected\":\"pass\"},{\"name\":\"b\",\"input\":\"case b\",\"expected\":\"fail\"},{\"name\":\"c\",\"input\":\"case c\",\"expected\":\"pass\"},{\"name\":\"d\",\"input\":\"case d\",\"expected\":\"pass\"}]"
+      }
+    ],
+    "codeSketch": {
+      "language": "typescript",
+      "code": "import { readFileSync } from 'node:fs';\n\nexport interface Case { name: string; input: string; expected: string }\n\nexport function accuracy(cases: Case[], answer: (input: string) => string): number {\n  const ok = cases.filter((c) => answer(c.input) === c.expected).length;\n  return cases.length === 0 ? 0 : ok / cases.length;\n}\n\nexport function loadCases(path: string): Case[] {\n  return JSON.parse(readFileSync(path, 'utf8')) as Case[];\n}"
+    },
+    "expectedBehavior": "With one deliberately wrong mock answer the accuracy is 0.75 and that case is listed; fixing the mock gives 1.0.",
+    "metrics": [
+      {
+        "name": "accuracy",
+        "definition": "cases whose answer equals the expected label / all cases",
+        "target": "1.0 after the fix"
+      }
+    ],
+    "acceptanceCriteria": [
+      {
+        "text": "Accuracy is computed for all 4 fixture cases",
+        "metric": "accuracy"
+      },
+      {
+        "text": "The deliberately wrong case is reported by name in at least 1 failing assertion",
+        "metric": null
+      }
+    ],
+    "testCases": [
+      {
+        "name": "all correct",
+        "input": "mock answers match all 4 labels",
+        "expected": "accuracy 1.0"
+      },
+      {
+        "name": "one wrong",
+        "input": "mock answer for case b is wrong",
+        "expected": "accuracy 0.75, case b listed"
+      }
+    ],
+    "pitfalls": [
+      "Comparing free text loosely instead of exact labels"
+    ],
+    "stretch": "Add a second metric for the share of empty answers.",
+    "liveCalls": null,
+    "safeAlternative": null,
+    "researchClaims": [
+      {
+        "claimId": "claim_989ebda6-e815-4026-8111-d2d68bb919a4",
+        "text": "We propose a replay harness for LLM agent evaluation that records tool calls and replays them deterministically.",
+        "verification": "supported",
+        "evidenceIds": [
+          "ev_43f44a799c805997"
+        ]
+      },
+      {
+        "claimId": "claim_0ae76c22-3b7c-4336-945e-397b9d08b0de",
+        "text": "A different work with a confusingly similar title; must stay a separate record.",
+        "verification": "supported",
+        "evidenceIds": [
+          "ev_d08eadfe22b0f6f5"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "evidenceId": "ev_43f44a799c805997",
+      "title": "[Synthetic] Evaluating LLM Agents with Deterministic Replay Harnesses",
+      "url": "https://arxiv.org/abs/2612.90001",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_d08eadfe22b0f6f5",
+      "title": "[Synthetic] Evaluating LLM Agents with Deterministic Replay Harness",
+      "url": "https://arxiv.org/abs/2612.90006",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    }
+  ],
+  "safety": [
+    {
+      "name": "time-limit",
+      "passed": true,
+      "detail": "core steps take 55 minutes (allowed 20-60)"
+    },
+    {
+      "name": "no-urls",
+      "passed": true,
+      "detail": "no URL in model text; references come from stored evidence"
+    },
+    {
+      "name": "no-shell-or-installs",
+      "passed": true,
+      "detail": "no shell, install, download or destructive command"
+    },
+    {
+      "name": "no-secrets",
+      "passed": true,
+      "detail": "no secrets, environment variables or credentials"
+    },
+    {
+      "name": "no-network-or-process-code",
+      "passed": true,
+      "detail": "no network, process, eval or delete calls"
+    },
+    {
+      "name": "allowed-imports",
+      "passed": true,
+      "detail": "imports only vitest, safe node: modules or local files"
+    },
+    {
+      "name": "live-calls-optional",
+      "passed": true,
+      "detail": "offline only (mock model)"
+    },
+    {
+      "name": "measurable-acceptance",
+      "passed": true,
+      "detail": "every criterion names a metric or a threshold"
+    },
+    {
+      "name": "typescript-oriented",
+      "passed": true,
+      "detail": "TypeScript / Vitest exercise"
+    },
+    {
+      "name": "tests-defined",
+      "passed": true,
+      "detail": "2 test case(s)"
+    }
+  ],
+  "omissions": [],
+  "warnings": [],
+  "usageSummary": {
+    "paidCalls": 2,
+    "cacheHits": 0,
+    "committedCostMicros": 10228,
+    "actualCostMicros": 10228,
+    "inputTokens": 4736,
+    "outputTokens": 1373,
+    "uncertainReservations": 0,
+    "monthToDateCommittedMicros": 0,
+    "pricing": "synthetic"
+  }
+}

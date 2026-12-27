@@ -1,0 +1,33 @@
+{
+  "name": "ai-engineering-radar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI Engineering Research Radar: deterministic research collection and verified learning reports",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "radar": "node --disable-warning=ExperimentalWarning src/cli.ts",
+    "db:migrate": "node --disable-warning=ExperimentalWarning src/cli.ts db:migrate",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "node --disable-warning=ExperimentalWarning tests/evals/run.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1",
+    "fast-xml-validator": "1.4.4",
+    "htmlparser2": "12.0.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.12",
+    "eslint": "10.17.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  }
+}

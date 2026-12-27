@@ -1,0 +1,39 @@
+# Saturday Intelligence: started by hand (Actions > Saturday Intelligence > Run workflow). Mode trial is offline and free; live makes paid
+# OpenAI calls within the caps in config/settings.json. The schedule stays commented out: unattended
+# paid runs need the Phase 5 gate (human audit and live quality evidence; docs/GITHUB_HOSTING.md).
+name: Saturday Intelligence
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'trial = offline fixtures, no cost; live = paid OpenAI calls'
+        type: choice
+        options: [trial, live]
+        default: trial
+      slot:
+        description: 'Slot date YYYY-MM-DD (empty = the latest slot)'
+        type: string
+        required: false
+      max_cost:
+        description: 'Lower cost cap for this run in USD, e.g. 0.10 (empty = the configured cap)'
+        type: string
+        required: false
+  # schedule:
+  #   - cron: '0 7 * * 6'   # UTC (Europe/Prague winter time); disabled until the gate is met
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    permissions:
+      contents: write
+    uses: ./.github/workflows/run.yml
+    with:
+      workflow: weekly-intelligence
+      mode: ${{ inputs.mode }}
+      slot: ${{ inputs.slot }}
+      max_cost: ${{ inputs.max_cost }}
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

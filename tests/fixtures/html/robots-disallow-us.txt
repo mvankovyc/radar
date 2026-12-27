@@ -1,0 +1,6 @@
+# synthetic
+User-agent: *
+Allow: /
+
+User-agent: ai-engineering-radar
+Disallow: /research

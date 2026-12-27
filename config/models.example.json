@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "provider": "openai",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "apiKeyEnvVar": "OPENAI_API_KEY",
+  "requestTimeoutMs": 60000,
+  "pricingVersion": "FILL-ME: e.g. openai-pricing-YYYY-MM-DD",
+  "roles": {
+    "research-scout": {
+      "model": null,
+      "reasoningEffort": null
+    },
+    "fact-checker": {
+      "model": null,
+      "reasoningEffort": null
+    },
+    "research-analyst": {
+      "model": null,
+      "reasoningEffort": null
+    },
+    "critical-reviewer": {
+      "model": null,
+      "reasoningEffort": null
+    },
+    "technical-educator": {
+      "model": null,
+      "reasoningEffort": null
+    },
+    "trend-analyst": {
+      "model": null,
+      "reasoningEffort": null
+    },
+    "lab-designer": {
+      "model": null,
+      "reasoningEffort": null
+    }
+  },
+  "workflowRoles": {
+    "wednesday-deep-dive": {
+      "research-analyst": {
+        "model": null,
+        "reasoningEffort": null
+      }
+    }
+  },
+  "pricing": {}
+}

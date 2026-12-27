@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "provider": "openai",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "apiKeyEnvVar": "OPENAI_API_KEY",
+  "requestTimeoutMs": 120000,
+  "pricingVersion": "openai-pricing-2026-12-25",
+  "roles": {
+    "research-scout": {
+      "model": "gpt-6-luna",
+      "reasoningEffort": "low"
+    },
+    "fact-checker": {
+      "model": "gpt-6-luna",
+      "reasoningEffort": "low"
+    },
+    "research-analyst": {
+      "model": "gpt-6-luna",
+      "reasoningEffort": "low"
+    },
+    "critical-reviewer": {
+      "model": "gpt-6-luna",
+      "reasoningEffort": "low"
+    },
+    "technical-educator": {
+      "model": "gpt-6-luna",
+      "reasoningEffort": "low"
+    },
+    "trend-analyst": {
+      "model": "gpt-6-luna",
+      "reasoningEffort": "low"
+    },
+    "lab-designer": {
+      "model": "gpt-6-luna",
+      "reasoningEffort": "medium"
+    }
+  },
+  "workflowRoles": {
+    "wednesday-deep-dive": {
+      "research-analyst": {
+        "model": "gpt-6.1-terra",
+        "reasoningEffort": "low"
+      },
+      "critical-reviewer": {
+        "model": "gpt-6.1-terra",
+        "reasoningEffort": "low"
+      },
+      "technical-educator": {
+        "model": "gpt-6.1-terra",
+        "reasoningEffort": "low"
+      },
+      "fact-checker": {
+        "model": "gpt-6.1-terra",
+        "reasoningEffort": "low"
+      }
+    }
+  },
+  "pricing": {
+    "gpt-6-luna": {
+      "inputMicrosPerMillionTokens": 100000,
+      "cachedInputMicrosPerMillionTokens": 10000,
+      "outputMicrosPerMillionTokens": 500000,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+      "verifiedAt": "2026-12-25"
+    },
+    "gpt-6.1-terra": {
+      "inputMicrosPerMillionTokens": 1000000,
+      "cachedInputMicrosPerMillionTokens": 50000,
+      "outputMicrosPerMillionTokens": 5000000,
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing",
+      "verifiedAt": "2026-12-25"
+    }
+  }
+}

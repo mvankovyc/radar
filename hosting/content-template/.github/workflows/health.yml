@@ -1,0 +1,63 @@
+# Source health from GitHub's servers (docs/GITHUB_HOSTING.md, "Sources from GitHub's servers").
+# Fetches and parses each source WITHOUT storing records, honouring robots.txt, and writes the
+# classification to the job summary. Started by hand; no model calls, no cost, nothing committed.
+name: Source health
+
+on:
+  workflow_dispatch:
+    inputs:
+      cadence:
+        description: 'Which sources'
+        type: choice
+        options: [daily, weekly]
+        default: daily
+
+permissions:
+  contents: read
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: radar
+      cancel-in-progress: false
+    env:
+      CADENCE: ${{ inputs.cadence }}
+      RADAR_REPO: ${{ vars.RADAR_REPO }}
+      RADAR_REF: ${{ vars.RADAR_REF }}
+    steps:
+      - name: Check inputs
+        run: |
+          set -eu
+          case "$CADENCE" in daily|weekly) ;; *) echo "cadence must be daily or weekly"; exit 1;; esac
+          printf '%s' "$RADAR_REPO" | grep -Eq '^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$' || { echo "set the repository variable RADAR_REPO"; exit 1; }
+          printf '%s' "$RADAR_REF" | grep -Eq '^[0-9a-f]{40}$' || { echo "set the repository variable RADAR_REF to a full commit"; exit 1; }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: content
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ vars.RADAR_REPO }}
+          ref: ${{ vars.RADAR_REF }}
+          path: radar
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: radar/package-lock.json
+      - name: Health check
+        working-directory: radar
+        env:
+          RADAR_CONFIG_DIR: ${{ github.workspace }}/content/config
+          RADAR_DB_PATH: ${{ runner.temp }}/health.db
+        run: |
+          npm ci --no-audit --no-fund
+          set +e
+          npm run --silent radar -- health --cadence "$CADENCE" > "$RUNNER_TEMP/health.txt" 2>&1; code=$?
+          { echo "Source health from a GitHub runner ($CADENCE), exit code $code"; echo '```'; cat "$RUNNER_TEMP/health.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          cat "$RUNNER_TEMP/health.txt"
+          # Exit code 3 = some source needs attention: reported in the summary, not a failed job.
+          [ $code -eq 0 ] || [ $code -eq 3 ]

@@ -1,0 +1,10 @@
+# Synthetic fixture modelled on the structure of arxiv.org/robots.txt (not a copy).
+User-agent: *
+Crawl-delay: 15
+Allow: /abs
+Allow: /html
+Allow: /pdf
+Disallow: /e-print
+Disallow: /src
+Disallow: /api
+Disallow: /search

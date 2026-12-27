@@ -1,0 +1,582 @@
+{
+  "schemaVersion": "deep-dive-report-v1",
+  "reportId": "report_7e5ecb19-fa7d-441f-aa76-972ac51ededb",
+  "workflowId": "wednesday-deep-dive",
+  "runId": "run_fbc4e858-15bc-4a22-9f9c-1d769d464617",
+  "revision": 1,
+  "generatedAt": "2026-12-20T06:00:00.000Z",
+  "slotDate": "2026-12-23",
+  "windowStart": "2026-12-16T06:30:00.000Z",
+  "windowEnd": "2026-12-23T06:30:00.000Z",
+  "timezone": "Europe/Prague",
+  "status": "published",
+  "statusReason": null,
+  "llm": {
+    "provider": "mock",
+    "synthetic": true,
+    "models": {
+      "research-analyst": "mock-model",
+      "critical-reviewer": "mock-model",
+      "technical-educator": "mock-model",
+      "fact-checker": "mock-model"
+    }
+  },
+  "items": [
+    {
+      "itemId": "item_5edb8017-c730-45e8-a0ae-756c41b35647",
+      "versionId": "ver_b9ebefd2-32ec-4396-9031-95dbc3056d36",
+      "arxivId": "2612.90001",
+      "version": 2,
+      "title": "[Synthetic] Evaluating LLM Agents with Deterministic Replay Harnesses",
+      "absUrl": "https://arxiv.org/abs/2612.90001v2",
+      "textUrl": "https://arxiv.org/html/2612.90001v2",
+      "access": "full_text",
+      "accessReason": "11 sections, 21 paragraphs, 1 tables",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "versionDate": "2026-12-18T17:00:00.000Z",
+      "reviewStatus": "preprint",
+      "score": 75.8,
+      "selection": "window"
+    }
+  ],
+  "sections": [
+    {
+      "id": "takeaway",
+      "title": "Executive takeaway",
+      "textClaimId": "claim_38fee89b-e29d-4a5e-a0e9-bd2ca9481d2f",
+      "pointClaimIds": [],
+      "note": null
+    },
+    {
+      "id": "problem",
+      "title": "Problem and prerequisites",
+      "textClaimId": "claim_5a92050d-0f40-4f43-8892-46120f76ed60",
+      "pointClaimIds": [],
+      "note": null
+    },
+    {
+      "id": "prior_approaches",
+      "title": "Existing approaches",
+      "textClaimId": "claim_d26e36c0-cd63-4e6b-8802-e8fe1592e6d9",
+      "pointClaimIds": [],
+      "note": null
+    },
+    {
+      "id": "innovation",
+      "title": "Innovation",
+      "textClaimId": "claim_263d02d1-9cd9-4c5f-9de3-c126ada2a7db",
+      "pointClaimIds": [],
+      "note": null
+    },
+    {
+      "id": "methodology",
+      "title": "Methodology",
+      "textClaimId": "claim_85b7be7c-57cc-4108-96db-3edb40e8312a",
+      "pointClaimIds": [],
+      "note": null
+    },
+    {
+      "id": "results",
+      "title": "Benchmark results",
+      "textClaimId": "claim_638c3913-5a3f-4ce7-97ec-c91d66d50b24",
+      "pointClaimIds": [],
+      "note": null
+    },
+    {
+      "id": "critique",
+      "title": "Critique and limitations",
+      "textClaimId": "claim_685ac9a4-f485-43d9-947d-2bad5e86fca4",
+      "pointClaimIds": [
+        "claim_d19105bb-72fe-49d1-b094-35ba6617ed5e",
+        "claim_4aeee8f7-65ea-468d-ab22-124d4aeeebc7"
+      ],
+      "note": null
+    },
+    {
+      "id": "artifacts",
+      "title": "Artifacts and reproducibility",
+      "textClaimId": "claim_31bbc0d6-2f2b-4869-b547-672c5914859e",
+      "pointClaimIds": [],
+      "note": null
+    },
+    {
+      "id": "implications",
+      "title": "Practical engineering and QA implications",
+      "textClaimId": "claim_7b809a3a-7166-4cd2-a39b-645179567c4b",
+      "pointClaimIds": [],
+      "note": null
+    }
+  ],
+  "results": [
+    {
+      "claimId": "claim_160a93d7-7bda-4e8c-848b-fca6c0f6e350",
+      "metric": "reported result",
+      "value": "31%",
+      "unit": null,
+      "baseline": null,
+      "condition": null
+    }
+  ],
+  "learning": {
+    "readingMinutes": 20,
+    "prerequisites": [],
+    "example": {
+      "title": "Illustrative sketch (original)",
+      "claimId": "claim_f4243cbf-67e5-4cfc-8a48-d5eb6754fde4",
+      "code": "export function isStable(runs: boolean[]): boolean {\n  return runs.every((r) => r === runs[0]);\n}"
+    },
+    "quiz": [
+      {
+        "position": 1,
+        "question": "What does the paper state in its innovation part?",
+        "answerClaimId": "claim_c3115fa4-af19-4346-9b48-c2c4cc6e1389",
+        "explanationClaimId": "claim_61cdcaf1-8d6d-4508-94a6-a96633ee5422"
+      },
+      {
+        "position": 2,
+        "question": "What does the paper state in its problem part?",
+        "answerClaimId": "claim_98408778-ce60-4654-8464-2bd3476bf847",
+        "explanationClaimId": "claim_7059dfdb-e2cc-4dae-be4c-e396679234f3"
+      },
+      {
+        "position": 3,
+        "question": "What does the paper state in its prior approaches part?",
+        "answerClaimId": "claim_a733844d-5e2c-46cc-a7e1-6ca50ddc5ab4",
+        "explanationClaimId": "claim_b076e4c6-ccec-4b85-8ab6-28831f87ce10"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claimId": "claim_ee8608b9-6b5f-4906-99a4-800f38c093e9",
+      "section": "innovation",
+      "origin": "analyst",
+      "text": "We propose a replay harness for LLM agent evaluation that records tool calls and replays them deterministically.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": []
+    },
+    {
+      "claimId": "claim_da52644f-74bc-4a2f-afb3-81f29f00dc24",
+      "section": "problem",
+      "origin": "analyst",
+      "text": "Tool-using LLM agents are hard to test because the tools they call return different results from one run to the next.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_e26b97735bcf2ee4"
+      ],
+      "revisedBy": null,
+      "basedOn": []
+    },
+    {
+      "claimId": "claim_729c11bc-c595-4e67-bd31-e79078669cd4",
+      "section": "prior_approaches",
+      "origin": "analyst",
+      "text": "Record-and-replay testing is established for web applications, where HTTP traffic is captured once and served from a cassette in later runs.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_da9f4c31cdbc84fa"
+      ],
+      "revisedBy": null,
+      "basedOn": []
+    },
+    {
+      "claimId": "claim_0937130b-15a3-4a63-a702-5eb0a50a3a8f",
+      "section": "methodology",
+      "origin": "analyst",
+      "text": "We evaluate on a synthetic benchmark of 3 agent test suites with 40 tasks each, covering web search, code execution and calendar tools.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_b1946e853207f718"
+      ],
+      "revisedBy": null,
+      "basedOn": []
+    },
+    {
+      "claimId": "claim_d19105bb-72fe-49d1-b094-35ba6617ed5e",
+      "section": "limitations",
+      "origin": "analyst",
+      "text": "The evaluation uses only synthetic suites, so the results may not transfer to production agents with larger tool catalogs.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_245fd017bdaca300"
+      ],
+      "revisedBy": null,
+      "basedOn": []
+    },
+    {
+      "claimId": "claim_160a93d7-7bda-4e8c-848b-fca6c0f6e350",
+      "section": "results",
+      "origin": "analyst",
+      "text": "On a synthetic benchmark the authors report 31% fewer flaky test failures.",
+      "kind": "author_reported_result",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": []
+    },
+    {
+      "claimId": "claim_229fbe87-a477-4d14-aaad-65be84f7b6b4",
+      "section": "artifacts",
+      "origin": "analyst",
+      "text": "The recording proxy is implemented as a thin wrapper around each tool client, so agents need no code changes to be recorded.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_d15123fe63904d2b"
+      ],
+      "revisedBy": null,
+      "basedOn": []
+    },
+    {
+      "claimId": "claim_48e69bbb-3868-4e75-9a2d-9b77bdf101e3",
+      "section": "implications",
+      "origin": "analyst",
+      "text": "Teams testing similar systems could evaluate whether this approach fits their own pipelines.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": []
+    },
+    {
+      "claimId": "claim_4aeee8f7-65ea-468d-ab22-124d4aeeebc7",
+      "section": "critique",
+      "origin": "reviewer",
+      "text": "The provided sections do not report an independent replication of these results.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "evidenceIds": [],
+      "revisedBy": null,
+      "basedOn": []
+    },
+    {
+      "claimId": "claim_38fee89b-e29d-4a5e-a0e9-bd2ca9481d2f",
+      "section": "takeaway",
+      "origin": "educator",
+      "text": "We propose a replay harness for LLM agent evaluation that records tool calls and replays them deterministically.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_ee8608b9-6b5f-4906-99a4-800f38c093e9"
+      ]
+    },
+    {
+      "claimId": "claim_263d02d1-9cd9-4c5f-9de3-c126ada2a7db",
+      "section": "innovation",
+      "origin": "educator",
+      "text": "We propose a replay harness for LLM agent evaluation that records tool calls and replays them deterministically.",
+      "kind": "interpretation",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_ee8608b9-6b5f-4906-99a4-800f38c093e9"
+      ]
+    },
+    {
+      "claimId": "claim_5a92050d-0f40-4f43-8892-46120f76ed60",
+      "section": "problem",
+      "origin": "educator",
+      "text": "Tool-using LLM agents are hard to test because the tools they call return different results from one run to the next.",
+      "kind": "interpretation",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_e26b97735bcf2ee4"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_da52644f-74bc-4a2f-afb3-81f29f00dc24"
+      ]
+    },
+    {
+      "claimId": "claim_d26e36c0-cd63-4e6b-8802-e8fe1592e6d9",
+      "section": "prior_approaches",
+      "origin": "educator",
+      "text": "Record-and-replay testing is established for web applications, where HTTP traffic is captured once and served from a cassette in later runs.",
+      "kind": "interpretation",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_da9f4c31cdbc84fa"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_729c11bc-c595-4e67-bd31-e79078669cd4"
+      ]
+    },
+    {
+      "claimId": "claim_85b7be7c-57cc-4108-96db-3edb40e8312a",
+      "section": "methodology",
+      "origin": "educator",
+      "text": "We evaluate on a synthetic benchmark of 3 agent test suites with 40 tasks each, covering web search, code execution and calendar tools.",
+      "kind": "interpretation",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_b1946e853207f718"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_0937130b-15a3-4a63-a702-5eb0a50a3a8f"
+      ]
+    },
+    {
+      "claimId": "claim_685ac9a4-f485-43d9-947d-2bad5e86fca4",
+      "section": "critique",
+      "origin": "educator",
+      "text": "The evaluation uses only synthetic suites, so the results may not transfer to production agents with larger tool catalogs.",
+      "kind": "interpretation",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_245fd017bdaca300"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_d19105bb-72fe-49d1-b094-35ba6617ed5e"
+      ]
+    },
+    {
+      "claimId": "claim_638c3913-5a3f-4ce7-97ec-c91d66d50b24",
+      "section": "results",
+      "origin": "educator",
+      "text": "On a synthetic benchmark the authors report 31% fewer flaky test failures.",
+      "kind": "interpretation",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_160a93d7-7bda-4e8c-848b-fca6c0f6e350"
+      ]
+    },
+    {
+      "claimId": "claim_31bbc0d6-2f2b-4869-b547-672c5914859e",
+      "section": "artifacts",
+      "origin": "educator",
+      "text": "The recording proxy is implemented as a thin wrapper around each tool client, so agents need no code changes to be recorded.",
+      "kind": "interpretation",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_d15123fe63904d2b"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_229fbe87-a477-4d14-aaad-65be84f7b6b4"
+      ]
+    },
+    {
+      "claimId": "claim_7b809a3a-7166-4cd2-a39b-645179567c4b",
+      "section": "implications",
+      "origin": "educator",
+      "text": "Teams testing similar systems could evaluate whether this approach fits their own pipelines.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_48e69bbb-3868-4e75-9a2d-9b77bdf101e3"
+      ]
+    },
+    {
+      "claimId": "claim_f4243cbf-67e5-4cfc-8a48-d5eb6754fde4",
+      "section": "example",
+      "origin": "educator",
+      "text": "An original illustration of where such a check could sit in a test suite; it is not from the paper and was not executed.",
+      "kind": "illustrative_example",
+      "verification": "not_applicable",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_ee8608b9-6b5f-4906-99a4-800f38c093e9"
+      ]
+    },
+    {
+      "claimId": "claim_c3115fa4-af19-4346-9b48-c2c4cc6e1389",
+      "section": "quiz",
+      "origin": "educator",
+      "text": "We propose a replay harness for LLM agent evaluation that records tool calls and replays them deterministically.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_ee8608b9-6b5f-4906-99a4-800f38c093e9"
+      ]
+    },
+    {
+      "claimId": "claim_61cdcaf1-8d6d-4508-94a6-a96633ee5422",
+      "section": "quiz",
+      "origin": "educator",
+      "text": "Taken directly from the verified claim.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "evidenceIds": [
+        "ev_517a7a147dd92eb7"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_ee8608b9-6b5f-4906-99a4-800f38c093e9"
+      ]
+    },
+    {
+      "claimId": "claim_98408778-ce60-4654-8464-2bd3476bf847",
+      "section": "quiz",
+      "origin": "educator",
+      "text": "Tool-using LLM agents are hard to test because the tools they call return different results from one run to the next.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_e26b97735bcf2ee4"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_da52644f-74bc-4a2f-afb3-81f29f00dc24"
+      ]
+    },
+    {
+      "claimId": "claim_7059dfdb-e2cc-4dae-be4c-e396679234f3",
+      "section": "quiz",
+      "origin": "educator",
+      "text": "Taken directly from the verified claim.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "evidenceIds": [
+        "ev_e26b97735bcf2ee4"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_da52644f-74bc-4a2f-afb3-81f29f00dc24"
+      ]
+    },
+    {
+      "claimId": "claim_a733844d-5e2c-46cc-a7e1-6ca50ddc5ab4",
+      "section": "quiz",
+      "origin": "educator",
+      "text": "Record-and-replay testing is established for web applications, where HTTP traffic is captured once and served from a cassette in later runs.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "evidenceIds": [
+        "ev_da9f4c31cdbc84fa"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_729c11bc-c595-4e67-bd31-e79078669cd4"
+      ]
+    },
+    {
+      "claimId": "claim_b076e4c6-ccec-4b85-8ab6-28831f87ce10",
+      "section": "quiz",
+      "origin": "educator",
+      "text": "Taken directly from the verified claim.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "evidenceIds": [
+        "ev_da9f4c31cdbc84fa"
+      ],
+      "revisedBy": null,
+      "basedOn": [
+        "claim_729c11bc-c595-4e67-bd31-e79078669cd4"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "evidenceId": "ev_517a7a147dd92eb7",
+      "locator": "abstract",
+      "url": "https://arxiv.org/abs/2612.90001v2",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_e26b97735bcf2ee4",
+      "locator": "§1 Introduction, ¶1",
+      "url": "https://arxiv.org/html/2612.90001v2",
+      "access": "full_text",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_da9f4c31cdbc84fa",
+      "locator": "§2 Related Work, ¶1",
+      "url": "https://arxiv.org/html/2612.90001v2",
+      "access": "full_text",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_d15123fe63904d2b",
+      "locator": "§3.2 Replay, ¶1",
+      "url": "https://arxiv.org/html/2612.90001v2",
+      "access": "full_text",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_b1946e853207f718",
+      "locator": "§4 Experimental Setup, ¶1",
+      "url": "https://arxiv.org/html/2612.90001v2",
+      "access": "full_text",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_245fd017bdaca300",
+      "locator": "§6 Limitations, ¶1",
+      "url": "https://arxiv.org/html/2612.90001v2",
+      "access": "full_text",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "arxiv-paper-text",
+      "status": "ok",
+      "health": null,
+      "newItems": 0,
+      "reason": "11 sections, 21 paragraphs, 1 tables"
+    }
+  ],
+  "candidates": {
+    "considered": 3,
+    "attempts": [
+      {
+        "versionId": "ver_b9ebefd2-32ec-4396-9031-95dbc3056d36",
+        "title": "[Synthetic] Evaluating LLM Agents with Deterministic Replay Harnesses",
+        "outcome": "full_text: 11 sections, 21 paragraphs, 1 tables"
+      }
+    ]
+  },
+  "omissions": [],
+  "warnings": [],
+  "usageSummary": {
+    "paidCalls": 5,
+    "cacheHits": 0,
+    "committedCostMicros": 26893,
+    "actualCostMicros": 26893,
+    "inputTokens": 12709,
+    "outputTokens": 3546,
+    "uncertainReservations": 0,
+    "monthToDateCommittedMicros": 0,
+    "pricing": "synthetic"
+  }
+}

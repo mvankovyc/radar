@@ -1,0 +1,447 @@
+{
+  "description": "Default offline fixture set (synthetic data). cs.CL returns malformed XML to demonstrate source-failure isolation. arxiv.org routes serve a synthetic paper page set for the Wednesday deep dive. Weekly-only sources (Google Research, Latent Space, DeepMind publications, Anthropic Engineering) have synthetic fixtures too; Anthropic Engineering re-lists one Anthropic Research post to exercise cross-source dedupe. code.claude.com routes serve a synthetic Claude Code documentation set (index, robots.txt, two pages) for the Sunday lesson.",
+  "defaultNow": "2026-12-20T06:00:00.000Z",
+  "routes": [
+    {
+      "host": "export.arxiv.org",
+      "path": "/api/query",
+      "query": {
+        "search_query": "cat:cs.AI",
+        "start": "0"
+      },
+      "headers": {
+        "content-type": "application/atom+xml"
+      },
+      "file": "arxiv/cs-ai-page1.xml"
+    },
+    {
+      "host": "export.arxiv.org",
+      "path": "/api/query",
+      "query": {
+        "search_query": "cat:cs.LG",
+        "start": "0"
+      },
+      "headers": {
+        "content-type": "application/atom+xml"
+      },
+      "file": "arxiv/cs-lg-page1.xml"
+    },
+    {
+      "host": "export.arxiv.org",
+      "path": "/api/query",
+      "query": {
+        "search_query": "cat:cs.CL"
+      },
+      "headers": {
+        "content-type": "application/atom+xml"
+      },
+      "file": "arxiv/malformed.xml"
+    },
+    {
+      "host": "huggingface.co",
+      "path": "/api/daily_papers",
+      "query": {
+        "date": "2026-12-19"
+      },
+      "headers": {
+        "content-type": "application/json",
+        "etag": "\"hf-1219\""
+      },
+      "file": "huggingface/2026-12-19.json"
+    },
+    {
+      "host": "huggingface.co",
+      "path": "/api/daily_papers",
+      "headers": {
+        "content-type": "application/json"
+      },
+      "file": "huggingface/empty.json"
+    },
+    {
+      "host": "simonwillison.net",
+      "path": "/atom/everything/",
+      "status": 304,
+      "whenIfNoneMatch": "\"sw-1\"",
+      "headers": {
+        "etag": "\"sw-1\""
+      }
+    },
+    {
+      "host": "simonwillison.net",
+      "path": "/atom/everything/",
+      "headers": {
+        "content-type": "application/atom+xml",
+        "etag": "\"sw-1\""
+      },
+      "file": "rss/simonwillison-atom.xml"
+    },
+    {
+      "host": "openai.com",
+      "path": "/news/rss.xml",
+      "headers": {
+        "content-type": "text/xml"
+      },
+      "file": "rss/openai-news.xml"
+    },
+    {
+      "host": "www.anthropic.com",
+      "path": "/robots.txt",
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "file": "html/robots-allow.txt"
+    },
+    {
+      "host": "www.anthropic.com",
+      "path": "/research",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/anthropic-research-index.html"
+    },
+    {
+      "host": "www.anthropic.com",
+      "path": "/research/synthetic-agent-eval-harness",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/anthropic-article-harness.html"
+    },
+    {
+      "host": "www.anthropic.com",
+      "path": "/research/synthetic-context-budgets",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/anthropic-article-context.html"
+    },
+    {
+      "host": "www.anthropic.com",
+      "path": "/research/synthetic-undated-note",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/anthropic-article-undated.html"
+    },
+    {
+      "host": "alignment.anthropic.com",
+      "path": "/robots.txt",
+      "status": 404
+    },
+    {
+      "host": "alignment.anthropic.com",
+      "path": "/",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/alignment-index.html"
+    },
+    {
+      "host": "alignment.anthropic.com",
+      "path": "/2026/synthetic-monitor-evals/",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/alignment-article-monitor.html"
+    },
+    {
+      "host": "alignment.anthropic.com",
+      "path": "/2026/synthetic-sabotage/",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/alignment-article-monitor.html"
+    },
+    {
+      "host": "arxiv.org",
+      "path": "/robots.txt",
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "file": "arxiv-web/robots.txt"
+    },
+    {
+      "host": "arxiv.org",
+      "path": "/abs/2612.90001v2",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "arxiv-web/abs-2612.90001v2.html"
+    },
+    {
+      "host": "arxiv.org",
+      "path": "/html/2612.90001v2",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "arxiv-web/html-2612.90001v2.html"
+    },
+    {
+      "host": "arxiv.org",
+      "path": "/abs/2612.90007",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "arxiv-web/abs-2612.90007.html"
+    },
+    {
+      "host": "karpathy.bearblog.dev",
+      "path": "/feed/",
+      "headers": {
+        "content-type": "application/atom+xml"
+      },
+      "file": "rss/watchlist-quiet.xml"
+    },
+    {
+      "host": "karpathy.github.io",
+      "path": "/feed.xml",
+      "headers": {
+        "content-type": "application/atom+xml"
+      },
+      "file": "rss/watchlist-quiet.xml"
+    },
+    {
+      "host": "huyenchip.com",
+      "path": "/feed.xml",
+      "headers": {
+        "content-type": "application/atom+xml"
+      },
+      "file": "rss/watchlist-quiet.xml"
+    },
+    {
+      "host": "lilianweng.github.io",
+      "path": "/index.xml",
+      "headers": {
+        "content-type": "application/atom+xml"
+      },
+      "file": "rss/watchlist-quiet.xml"
+    },
+    {
+      "host": "magazine.sebastianraschka.com",
+      "path": "/feed",
+      "headers": {
+        "content-type": "application/atom+xml"
+      },
+      "file": "rss/watchlist-quiet.xml"
+    },
+    {
+      "host": "borischerny.com",
+      "path": "/feed.xml",
+      "headers": {
+        "content-type": "application/atom+xml"
+      },
+      "file": "rss/watchlist-quiet.xml"
+    },
+    {
+      "host": "www.deeplearning.ai",
+      "path": "/robots.txt",
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "file": "html/robots-allow.txt"
+    },
+    {
+      "host": "www.deeplearning.ai",
+      "path": "/the-batch",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/batch-index.html"
+    },
+    {
+      "host": "www.deeplearning.ai",
+      "path": "/the-batch/issue-901",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/batch-issue-901.html"
+    },
+    {
+      "host": "www.deeplearning.ai",
+      "path": "/the-batch/issue-900",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/batch-issue-900.html"
+    },
+    {
+      "host": "www.deeplearning.ai",
+      "path": "/the-batch/issue-899",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/batch-issue-899.html"
+    },
+    {
+      "host": "www.langchain.com",
+      "path": "/robots.txt",
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "file": "html/robots-allow.txt"
+    },
+    {
+      "host": "www.langchain.com",
+      "path": "/blog",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/langchain-index.html"
+    },
+    {
+      "host": "www.langchain.com",
+      "path": "/blog/synthetic-agent-trajectories",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/langchain-article-synthetic-agent-trajectories.html"
+    },
+    {
+      "host": "www.langchain.com",
+      "path": "/blog/synthetic-persistent-agents",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/langchain-article-synthetic-persistent-agents.html"
+    },
+    {
+      "host": "www.langchain.com",
+      "path": "/blog/synthetic-newsletter",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/langchain-article-synthetic-newsletter.html"
+    },
+    {
+      "host": "www.langchain.com",
+      "path": "/blog/synthetic-older-eval-post",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/langchain-article-synthetic-older-eval-post.html"
+    },
+    {
+      "host": "www.langchain.com",
+      "path": "/blog/synthetic-older-case-study",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/langchain-article-synthetic-older-case-study.html"
+    },
+    {
+      "host": "research.google",
+      "path": "/robots.txt",
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "file": "html/robots-allow.txt"
+    },
+    {
+      "host": "research.google",
+      "path": "/blog/rss/",
+      "headers": {
+        "content-type": "application/rss+xml"
+      },
+      "file": "rss/google-research.xml"
+    },
+    {
+      "host": "www.latent.space",
+      "path": "/robots.txt",
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "file": "html/robots-allow.txt"
+    },
+    {
+      "host": "www.latent.space",
+      "path": "/feed",
+      "headers": {
+        "content-type": "application/rss+xml"
+      },
+      "file": "rss/latent-space.xml"
+    },
+    {
+      "host": "deepmind.google",
+      "path": "/robots.txt",
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "file": "html/robots-allow.txt"
+    },
+    {
+      "host": "deepmind.google",
+      "path": "/research/publications/",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/deepmind-publications-index.html"
+    },
+    {
+      "host": "deepmind.google",
+      "path": "/research/publications/900001/",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/deepmind-publication-900001.html"
+    },
+    {
+      "host": "deepmind.google",
+      "path": "/research/publications/900002/",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/deepmind-publication-900002.html"
+    },
+    {
+      "host": "www.anthropic.com",
+      "path": "/engineering",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/anthropic-engineering-index.html"
+    },
+    {
+      "host": "www.anthropic.com",
+      "path": "/engineering/synthetic-writing-tools-for-agents",
+      "headers": {
+        "content-type": "text/html"
+      },
+      "file": "html/anthropic-engineering-tools.html"
+    },
+    {
+      "host": "code.claude.com",
+      "path": "/robots.txt",
+      "headers": {
+        "content-type": "text/plain"
+      },
+      "file": "claude-code-docs/robots.txt"
+    },
+    {
+      "host": "code.claude.com",
+      "path": "/docs/llms.txt",
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "etag": "\"idx-1\""
+      },
+      "file": "claude-code-docs/llms.txt"
+    },
+    {
+      "host": "code.claude.com",
+      "path": "/docs/en/overview.md",
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "etag": "\"ov-1\""
+      },
+      "file": "claude-code-docs/overview.md"
+    },
+    {
+      "host": "code.claude.com",
+      "path": "/docs/en/quickstart.md",
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "etag": "\"qs-1\""
+      },
+      "file": "claude-code-docs/quickstart.md"
+    }
+  ]
+}

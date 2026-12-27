@@ -1,0 +1,6 @@
+# Synthetic fixture: disallows HTML papers for this tool only.
+User-agent: *
+Allow: /
+
+User-agent: ai-engineering-radar
+Disallow: /html

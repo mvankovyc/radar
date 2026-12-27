@@ -1,0 +1,41 @@
+[
+  {
+    "paper": {
+      "id": "2612.90001",
+      "title": "[Synthetic] Evaluating LLM Agents with Deterministic Replay Harnesses",
+      "summary": "We propose a replay harness for LLM agent evaluation (synthetic fixture).",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "upvotes": 42,
+      "authors": [
+        {
+          "name": "Fixture Author Alpha"
+        },
+        {
+          "name": "Fixture Author Beta"
+        }
+      ],
+      "submittedOnDailyAt": "2026-12-19T00:00:00.000Z"
+    },
+    "publishedAt": "2026-12-19T06:00:00.000Z",
+    "title": "[Synthetic] Evaluating LLM Agents with Deterministic Replay Harnesses"
+  },
+  {
+    "paper": {
+      "id": "2612.90007",
+      "title": "[Synthetic] Context Compression for Long-Running Coding Agents",
+      "summary": "We study context compression for coding agents that run for hours (synthetic fixture).",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "upvotes": 7,
+      "authors": [
+        {
+          "name": "Fixture Author Lambda"
+        }
+      ],
+      "submittedOnDailyAt": "2026-12-19T00:00:00.000Z"
+    },
+    "publishedAt": "2026-12-19T06:00:00.000Z"
+  },
+  {
+    "unexpected": "shape"
+  }
+]

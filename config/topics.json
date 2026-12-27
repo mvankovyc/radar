@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "globalExclusions": ["stock price", "share price", "cryptocurrency", "memecoin", "market cap"],
+  "minCandidateScore": 0.6,
+  "topics": [
+    {
+      "id": "agentic-ai",
+      "label": "Agentic AI and orchestration",
+      "priority": "high",
+      "weight": 0.8,
+      "keywords": ["agentic", "llm agent", "ai agent", "autonomous agent", "agent orchestration", "agent workflow", "planning agent"],
+      "exclusions": ["reinforcement learning agent for atari"]
+    },
+    {
+      "id": "llm-evaluation",
+      "label": "LLM evaluation and AI testing",
+      "priority": "critical",
+      "weight": 1.0,
+      "keywords": ["llm evaluation", "evaluation of large language models", "llm-as-a-judge", "llm as a judge", "llm judge", "llm-judge", "test generation", "ai testing", "red teaming", "eval harness", "agent evaluation", "evaluating llm", "evaluation of llm", "evaluating language model", "evaluating agent", "agent benchmark", "llm benchmark", "evaluation framework", "metamorphic testing", "software testing", "test case generation", "test suite"],
+      "exclusions": [],
+      "titleKeywords": { "terms": ["benchmark", "benchmarking", "evaluating", "evaluation", "testing", "eval"], "requireAny": ["llm", "language model", "agent", "agentic"] }
+    },
+    {
+      "id": "production-ai-engineering",
+      "label": "Production AI engineering",
+      "priority": "medium",
+      "weight": 0.5,
+      "keywords": ["llmops", "llm deployment", "model deployment", "deploying llm", "llm serving", "model serving", "inference serving", "in production", "production deployment", "cost reduction", "in the wild"],
+      "exclusions": []
+    },
+    {
+      "id": "reliability-observability",
+      "label": "Reliability and observability",
+      "priority": "critical",
+      "weight": 1.0,
+      "keywords": ["observability", "hallucination", "failure mode", "agent reliability", "llm reliability", "reliability of llm", "runtime monitoring", "agent monitoring", "llm monitoring", "safety monitor", "tracing"],
+      "exclusions": []
+    },
+    {
+      "id": "context-engineering",
+      "label": "Context engineering",
+      "priority": "critical",
+      "weight": 1.0,
+      "keywords": ["context engineering", "context window", "long context", "prompt engineering", "context compression", "prompt caching"],
+      "exclusions": []
+    },
+    {
+      "id": "multi-agent",
+      "label": "Multi-agent systems",
+      "priority": "high",
+      "weight": 0.8,
+      "keywords": ["multi-agent", "multiagent", "agent collaboration", "agent debate"],
+      "exclusions": []
+    },
+    {
+      "id": "tool-calling-mcp",
+      "label": "Tool calling and MCP",
+      "priority": "high",
+      "weight": 0.8,
+      "keywords": ["tool calling", "tool use", "function calling", "model context protocol", "mcp"],
+      "exclusions": []
+    },
+    {
+      "id": "agent-memory",
+      "label": "Agent memory",
+      "priority": "high",
+      "weight": 0.8,
+      "keywords": ["agent memory", "long-term memory", "episodic memory", "memory-augmented"],
+      "exclusions": []
+    },
+    {
+      "id": "security-guardrails",
+      "label": "Security and guardrails",
+      "priority": "high",
+      "weight": 0.8,
+      "keywords": ["prompt injection", "jailbreak", "guardrail", "llm security", "data exfiltration", "safety filter"],
+      "exclusions": []
+    },
+    {
+      "id": "ai-assisted-software-dev",
+      "label": "AI-assisted software development",
+      "priority": "critical",
+      "weight": 1.0,
+      "keywords": ["code generation", "coding agent", "program repair", "swe-bench", "software engineering agent", "code review"],
+      "exclusions": []
+    },
+    {
+      "id": "inference-efficiency",
+      "label": "Inference and token efficiency",
+      "priority": "high",
+      "weight": 0.8,
+      "keywords": ["inference efficiency", "efficient inference", "speculative decoding", "kv cache", "llm quantization", "quantized llm", "token efficiency", "llm distillation", "distilling large language model"],
+      "exclusions": []
+    },
+    {
+      "id": "rag-retrieval",
+      "label": "RAG and retrieval",
+      "priority": "high",
+      "weight": 0.8,
+      "keywords": ["retrieval-augmented", "retrieval augmented", "rag", "reranking", "dense retrieval"],
+      "exclusions": []
+    },
+    {
+      "id": "reasoning-models",
+      "label": "Reasoning models",
+      "priority": "high",
+      "weight": 0.8,
+      "keywords": ["reasoning model", "chain-of-thought", "chain of thought", "test-time compute", "test-time scaling"],
+      "exclusions": []
+    },
+    {
+      "id": "model-architectures",
+      "label": "Model architectures",
+      "priority": "medium",
+      "weight": 0.5,
+      "keywords": ["transformer architecture", "mixture of experts", "mixture-of-experts", "state space model", "attention mechanism"],
+      "exclusions": []
+    },
+    {
+      "id": "fine-tuning",
+      "label": "Fine-tuning",
+      "priority": "critical",
+      "weight": 1.0,
+      "keywords": ["llm fine-tuning", "fine-tuning llm", "fine-tuning large language model", "fine-tuning language model", "parameter-efficient fine-tuning", "lora", "instruction tuning", "rlhf", "preference optimization"],
+      "exclusions": []
+    },
+    {
+      "id": "multimodal",
+      "label": "Multimodal AI",
+      "priority": "medium",
+      "weight": 0.5,
+      "keywords": ["multimodal llm", "multimodal large language model", "multimodal agent", "vision-language model", "vision language model"],
+      "exclusions": []
+    },
+    {
+      "id": "robotics",
+      "label": "Robotics and physical AI",
+      "priority": "low",
+      "weight": 0.2,
+      "keywords": ["robotics", "robot manipulation", "embodied"],
+      "exclusions": []
+    }
+  ]
+}

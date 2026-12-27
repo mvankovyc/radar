@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "level": 1,
+      "title": "Foundations"
+    },
+    {
+      "level": 2,
+      "title": "Context"
+    },
+    {
+      "level": 3,
+      "title": "Control"
+    },
+    {
+      "level": 4,
+      "title": "Extend"
+    },
+    {
+      "level": 5,
+      "title": "Automate"
+    },
+    {
+      "level": 6,
+      "title": "Build and review"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "overview",
+      "level": 1,
+      "title": "What Claude Code is",
+      "pages": [
+        "overview"
+      ]
+    },
+    {
+      "id": "first-session",
+      "level": 1,
+      "title": "Your first session",
+      "pages": [
+        "quickstart"
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "level": 1,
+      "title": "How Claude Code works",
+      "pages": [
+        "how-claude-code-works"
+      ]
+    },
+    {
+      "id": "feature-map",
+      "level": 1,
+      "title": "The feature map",
+      "pages": [
+        "features-overview"
+      ]
+    },
+    {
+      "id": "everyday-workflows",
+      "level": 1,
+      "title": "Everyday workflows",
+      "pages": [
+        "common-workflows"
+      ]
+    },
+    {
+      "id": "memory",
+      "level": 2,
+      "title": "CLAUDE.md and memory",
+      "pages": [
+        "memory"
+      ]
+    },
+    {
+      "id": "claude-directory",
+      "level": 2,
+      "title": "The .claude folder",
+      "pages": [
+        "claude-directory"
+      ]
+    },
+    {
+      "id": "context-window",
+      "level": 2,
+      "title": "The context window",
+      "pages": [
+        "context-window"
+      ]
+    },
+    {
+      "id": "sessions",
+      "level": 2,
+      "title": "Sessions: resume, continue, branch",
+      "pages": [
+        "sessions"
+      ]
+    },
+    {
+      "id": "best-practices",
+      "level": 2,
+      "title": "Best practices",
+      "pages": [
+        "best-practices"
+      ]
+    },
+    {
+      "id": "permissions",
+      "level": 3,
+      "title": "Permissions",
+      "pages": [
+        "permissions"
+      ]
+    },
+    {
+      "id": "permission-modes",
+      "level": 3,
+      "title": "Permission modes",
+      "pages": [
+        "permission-modes"
+      ]
+    },
+    {
+      "id": "settings",
+      "level": 3,
+      "title": "Settings and their scopes",
+      "pages": [
+        "settings"
+      ]
+    },
+    {
+      "id": "models",
+      "level": 3,
+      "title": "Choosing and configuring models",
+      "pages": [
+        "model-config"
+      ]
+    },
+    {
+      "id": "commands",
+      "level": 3,
+      "title": "Built-in commands",
+      "pages": [
+        "commands"
+      ]
+    },
+    {
+      "id": "skills",
+      "level": 4,
+      "title": "Skills",
+      "pages": [
+        "skills"
+      ]
+    },
+    {
+      "id": "subagents",
+      "level": 4,
+      "title": "Subagents",
+      "pages": [
+        "sub-agents"
+      ]
+    },
+    {
+      "id": "hooks",
+      "level": 4,
+      "title": "Hooks",
+      "pages": [
+        "hooks-guide"
+      ]
+    },
+    {
+      "id": "mcp-first-server",
+      "level": 4,
+      "title": "MCP: your first server",
+      "pages": [
+        "mcp-quickstart"
+      ]
+    },
+    {
+      "id": "mcp-in-depth",
+      "level": 4,
+      "title": "MCP in depth",
+      "pages": [
+        "mcp"
+      ]
+    },
+    {
+      "id": "output-styles",
+      "level": 4,
+      "title": "Output styles",
+      "pages": [
+        "output-styles"
+      ]
+    },
+    {
+      "id": "headless",
+      "level": 5,
+      "title": "Headless mode and scripts",
+      "pages": [
+        "headless"
+      ]
+    },
+    {
+      "id": "worktrees",
+      "level": 5,
+      "title": "Parallel work with worktrees",
+      "pages": [
+        "worktrees"
+      ]
+    },
+    {
+      "id": "github-actions",
+      "level": 5,
+      "title": "Claude Code in GitHub Actions",
+      "pages": [
+        "github-actions"
+      ]
+    },
+    {
+      "id": "scheduled-tasks",
+      "level": 5,
+      "title": "Scheduled tasks",
+      "pages": [
+        "scheduled-tasks"
+      ]
+    },
+    {
+      "id": "sandboxing",
+      "level": 5,
+      "title": "Sandboxing",
+      "pages": [
+        "sandboxing"
+      ]
+    },
+    {
+      "id": "plugins",
+      "level": 6,
+      "title": "Plugins: use and create",
+      "pages": [
+        "plugins/overview",
+        "plugins/create"
+      ]
+    },
+    {
+      "id": "local-code-review",
+      "level": 6,
+      "title": "Local code review",
+      "pages": [
+        "code-review-local"
+      ]
+    },
+    {
+      "id": "security-guidance",
+      "level": 6,
+      "title": "Security guidance",
+      "pages": [
+        "security-guidance"
+      ]
+    },
+    {
+      "id": "agent-teams",
+      "level": 6,
+      "title": "Agent teams",
+      "pages": [
+        "agent-teams"
+      ]
+    }
+  ]
+}

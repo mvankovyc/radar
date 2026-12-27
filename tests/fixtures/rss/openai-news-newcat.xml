@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC FIXTURE: invented items. -->
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel>
+  <title><![CDATA[Fixture News]]></title><link>https://openai.com/news</link><description>fixture</description>
+  <item><title><![CDATA[[Synthetic] Measuring oversight of coding agents]]></title>
+    <description><![CDATA[<p>We measure human oversight of agent-mediated research.</p>]]></description>
+    <link>https://openai.com/index/synthetic-oversight-of-agents</link><guid isPermaLink="true">https://openai.com/index/synthetic-oversight-of-agents</guid>
+    <category><![CDATA[Research]]></category><pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate></item>
+  <item><title><![CDATA[[Synthetic] Reconstructing crystal structures with AI]]></title>
+    <description><![CDATA[<p>A materials-science collaboration.</p>]]></description>
+    <link>https://openai.com/index/synthetic-crystal-structures</link><guid>https://openai.com/index/synthetic-crystal-structures</guid>
+    <category><![CDATA[Research]]></category><pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate></item>
+  <item><title><![CDATA[[Synthetic] A product launch]]></title><description><![CDATA[<p>New product.</p>]]></description>
+    <link>https://openai.com/index/synthetic-product</link><guid>https://openai.com/index/synthetic-product</guid>
+    <category><![CDATA[Product]]></category><pubDate>Sat, 19 Dec 2026 19:00:00 GMT</pubDate></item>
+  <item><title><![CDATA[[Synthetic] Old research post]]></title><description>old</description>
+    <link>https://openai.com/index/synthetic-old-research</link><guid>https://openai.com/index/synthetic-old-research</guid>
+    <category><![CDATA[Research]]></category><pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate></item>
+  <item><title><![CDATA[[Synthetic] Building with the Responses API]]></title><description><![CDATA[<p>Developer platform update.</p>]]></description>
+    <link>https://openai.com/index/synthetic-responses-api</link><guid>https://openai.com/index/synthetic-responses-api</guid>
+    <category><![CDATA[Product]]></category><pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate></item>
+  <item><title><![CDATA[[Synthetic] Notes from a team]]></title><description><![CDATA[<p>How we use coding agents internally.</p>]]></description>
+    <link>https://openai.com/index/synthetic-team-notes</link><guid>https://openai.com/index/synthetic-team-notes</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 GMT</pubDate></item>
+  <item><title><![CDATA[[Synthetic] Office opening]]></title><description><![CDATA[<p>A new office.</p>]]></description>
+    <link>https://openai.com/index/synthetic-office</link><guid>https://openai.com/index/synthetic-office</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 GMT</pubDate></item>
+  <item><title><![CDATA[[Synthetic] Monitoring chain of thought]]></title><description><![CDATA[<p>Oversight methods.</p>]]></description>
+    <link>https://openai.com/index/synthetic-cot-monitoring</link><guid>https://openai.com/index/synthetic-cot-monitoring</guid>
+    <category><![CDATA[  Safety   &  Alignment ]]></category><pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate></item>
+  <item><title><![CDATA[[Synthetic] A podcast episode]]></title><description><![CDATA[<p>Conversation.</p>]]></description>
+    <link>https://openai.com/index/synthetic-podcast</link><guid>https://openai.com/index/synthetic-podcast</guid>
+    <category><![CDATA[Podcast]]></category><pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate></item>
+  <item><title><![CDATA[[Synthetic] Frontier science roundup]]></title><description><![CDATA[<p>Lab results.</p>]]></description>
+    <link>https://openai.com/index/synthetic-frontier</link><guid>https://openai.com/index/synthetic-frontier</guid>
+    <category><![CDATA[Frontier Science]]></category><pubDate>Sat, 19 Dec 2026 18:00:00 GMT</pubDate></item>
+</channel></rss>

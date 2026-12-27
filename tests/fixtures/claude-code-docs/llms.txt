@@ -1,0 +1,42 @@
+# Claude Code Docs (synthetic fixture)
+
+> Synthetic test index: the real one is at the docs site. Titles and descriptions here are made up.
+
+## Lessons
+
+- [[Synthetic] What Claude Code is](https://code.claude.com/docs/en/overview.md): Synthetic description of overview.
+- [[Synthetic] Your first session](https://code.claude.com/docs/en/quickstart.md): Synthetic description of quickstart.
+- [[Synthetic] How Claude Code works](https://code.claude.com/docs/en/how-claude-code-works.md): Synthetic description of how-claude-code-works.
+- [[Synthetic] The feature map](https://code.claude.com/docs/en/features-overview.md): Synthetic description of features-overview.
+- [[Synthetic] Everyday workflows](https://code.claude.com/docs/en/common-workflows.md): Synthetic description of common-workflows.
+- [[Synthetic] CLAUDE.md and memory](https://code.claude.com/docs/en/memory.md): Synthetic description of memory.
+- [[Synthetic] The .claude folder](https://code.claude.com/docs/en/claude-directory.md): Synthetic description of claude-directory.
+- [[Synthetic] The context window](https://code.claude.com/docs/en/context-window.md): Synthetic description of context-window.
+- [[Synthetic] Sessions: resume, continue, branch](https://code.claude.com/docs/en/sessions.md): Synthetic description of sessions.
+- [[Synthetic] Best practices](https://code.claude.com/docs/en/best-practices.md): Synthetic description of best-practices.
+- [[Synthetic] Permissions](https://code.claude.com/docs/en/permissions.md): Synthetic description of permissions.
+- [[Synthetic] Permission modes](https://code.claude.com/docs/en/permission-modes.md): Synthetic description of permission-modes.
+- [[Synthetic] Settings and their scopes](https://code.claude.com/docs/en/settings.md): Synthetic description of settings.
+- [[Synthetic] Choosing and configuring models](https://code.claude.com/docs/en/model-config.md): Synthetic description of model-config.
+- [[Synthetic] Built-in commands](https://code.claude.com/docs/en/commands.md): Synthetic description of commands.
+- [[Synthetic] Skills](https://code.claude.com/docs/en/skills.md): Synthetic description of skills.
+- [[Synthetic] Subagents](https://code.claude.com/docs/en/sub-agents.md): Synthetic description of sub-agents.
+- [[Synthetic] Hooks](https://code.claude.com/docs/en/hooks-guide.md): Synthetic description of hooks-guide.
+- [[Synthetic] MCP: your first server](https://code.claude.com/docs/en/mcp-quickstart.md): Synthetic description of mcp-quickstart.
+- [[Synthetic] MCP in depth](https://code.claude.com/docs/en/mcp.md): Synthetic description of mcp.
+- [[Synthetic] Output styles](https://code.claude.com/docs/en/output-styles.md): Synthetic description of output-styles.
+- [[Synthetic] Headless mode and scripts](https://code.claude.com/docs/en/headless.md): Synthetic description of headless.
+- [[Synthetic] Parallel work with worktrees](https://code.claude.com/docs/en/worktrees.md): Synthetic description of worktrees.
+- [[Synthetic] Claude Code in GitHub Actions](https://code.claude.com/docs/en/github-actions.md): Synthetic description of github-actions.
+- [[Synthetic] Scheduled tasks](https://code.claude.com/docs/en/scheduled-tasks.md): Synthetic description of scheduled-tasks.
+- [[Synthetic] Sandboxing](https://code.claude.com/docs/en/sandboxing.md): Synthetic description of sandboxing.
+- [[Synthetic] Plugins: use and create](https://code.claude.com/docs/en/plugins/overview.md): Synthetic description of plugins/overview.
+- [[Synthetic] Plugins: use and create](https://code.claude.com/docs/en/plugins/create.md): Synthetic description of plugins/create.
+- [[Synthetic] Local code review](https://code.claude.com/docs/en/code-review-local.md): Synthetic description of code-review-local.
+- [[Synthetic] Security guidance](https://code.claude.com/docs/en/security-guidance.md): Synthetic description of security-guidance.
+- [[Synthetic] Agent teams](https://code.claude.com/docs/en/agent-teams.md): Synthetic description of agent-teams.
+
+## Other
+
+- [[Synthetic] Changelog](https://code.claude.com/docs/en/changelog.md): Synthetic.
+- Not a page line

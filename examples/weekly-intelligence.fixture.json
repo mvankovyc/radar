@@ -1,0 +1,1546 @@
+{
+  "schemaVersion": "weekly-intelligence-report-v1",
+  "reportId": "report_d6ba6f57-69df-4b8f-a22a-2c46c30eac41",
+  "workflowId": "weekly-intelligence",
+  "runId": "run_f35cfc5b-155a-493e-987f-aef5c26c7d9b",
+  "revision": 1,
+  "generatedAt": "2026-12-20T06:00:00.000Z",
+  "slotDate": "2026-12-26",
+  "windowStart": "2026-12-19T07:00:00.000Z",
+  "windowEnd": "2026-12-26T07:00:00.000Z",
+  "timezone": "Europe/Prague",
+  "status": "published",
+  "statusReason": null,
+  "llm": {
+    "provider": "mock",
+    "synthetic": true,
+    "models": {
+      "research-scout": "mock-model",
+      "trend-analyst": "mock-model",
+      "fact-checker": "mock-model"
+    }
+  },
+  "snapshot": {
+    "window": {
+      "start": "2026-12-19T07:00:00.000Z",
+      "end": "2026-12-26T07:00:00.000Z",
+      "priorStart": "2026-12-12T07:00:00.000Z"
+    },
+    "history": {
+      "trackedSince": "2026-12-20T06:00:00.000Z",
+      "daysOfHistory": 6,
+      "baseline": "unavailable",
+      "baselineReason": "Tracked history starts 2026-12-20; the prior week (2026-12-12 to 2026-12-19) is not fully covered, so no week-over-week change is computed.",
+      "horizons": [
+        {
+          "days": 30,
+          "available": false,
+          "reason": "6 day(s) of tracked history",
+          "topicCounts": null
+        },
+        {
+          "days": 90,
+          "available": false,
+          "reason": "6 day(s) of tracked history",
+          "topicCounts": null
+        },
+        {
+          "days": 180,
+          "available": false,
+          "reason": "6 day(s) of tracked history",
+          "topicCounts": null
+        }
+      ]
+    },
+    "totals": {
+      "current": {
+        "items": 28,
+        "relevant": 23,
+        "distinctWorks": 22,
+        "papers": 7,
+        "posts": 21,
+        "revisedItems": 0,
+        "sightings": 31,
+        "mergedPossibleDuplicates": 1,
+        "repostsOfEarlierItems": 0,
+        "collectionDays": 1
+      },
+      "prior": {
+        "items": 0,
+        "relevant": 0,
+        "distinctWorks": 0,
+        "papers": 0,
+        "posts": 0,
+        "revisedItems": 0,
+        "sightings": 0,
+        "mergedPossibleDuplicates": 0,
+        "repostsOfEarlierItems": 0,
+        "collectionDays": 0
+      }
+    },
+    "topics": [
+      {
+        "topicId": "llm-evaluation",
+        "label": "LLM evaluation and AI testing",
+        "priority": "critical",
+        "current": 6,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": false
+      },
+      {
+        "topicId": "agentic-ai",
+        "label": "Agentic AI and orchestration",
+        "priority": "high",
+        "current": 5,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": false
+      },
+      {
+        "topicId": "ai-assisted-software-dev",
+        "label": "AI-assisted software development",
+        "priority": "critical",
+        "current": 4,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "context-engineering",
+        "label": "Context engineering",
+        "priority": "critical",
+        "current": 4,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "tool-calling-mcp",
+        "label": "Tool calling and MCP",
+        "priority": "high",
+        "current": 2,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "production-ai-engineering",
+        "label": "Production AI engineering",
+        "priority": "medium",
+        "current": 1,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "rag-retrieval",
+        "label": "RAG and retrieval",
+        "priority": "high",
+        "current": 1,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "reasoning-models",
+        "label": "Reasoning models",
+        "priority": "high",
+        "current": 1,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "security-guardrails",
+        "label": "Security and guardrails",
+        "priority": "high",
+        "current": 1,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "agent-memory",
+        "label": "Agent memory",
+        "priority": "high",
+        "current": 0,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "fine-tuning",
+        "label": "Fine-tuning",
+        "priority": "critical",
+        "current": 0,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "inference-efficiency",
+        "label": "Inference and token efficiency",
+        "priority": "high",
+        "current": 0,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "model-architectures",
+        "label": "Model architectures",
+        "priority": "medium",
+        "current": 0,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "multi-agent",
+        "label": "Multi-agent systems",
+        "priority": "high",
+        "current": 0,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "multimodal",
+        "label": "Multimodal AI",
+        "priority": "medium",
+        "current": 0,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "reliability-observability",
+        "label": "Reliability and observability",
+        "priority": "critical",
+        "current": 0,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      },
+      {
+        "topicId": "robotics",
+        "label": "Robotics and physical AI",
+        "priority": "low",
+        "current": 0,
+        "prior": 0,
+        "comparableCurrent": null,
+        "comparablePrior": null,
+        "change": "no_baseline",
+        "smallSample": true
+      }
+    ],
+    "sources": [
+      {
+        "sourceId": "andrew-ng",
+        "name": "The Batch (DeepLearning.AI, Andrew Ng's letter)",
+        "kind": "practitioner-blog",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 1
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "anthropic-alignment",
+        "name": "Anthropic Alignment Science Blog",
+        "kind": "vendor-research",
+        "official": true,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 1
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "anthropic-engineering",
+        "name": "Anthropic Engineering",
+        "kind": "vendor-research",
+        "official": true,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 2
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "anthropic-research",
+        "name": "Anthropic Research",
+        "kind": "vendor-research",
+        "official": true,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 3
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "arxiv-cs-ai",
+        "name": "arXiv cs.AI",
+        "kind": "preprint-server",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 4
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "arxiv-cs-cl",
+        "name": "arXiv cs.CL",
+        "kind": "preprint-server",
+        "official": false,
+        "trackedSince": null,
+        "current": {
+          "runs": 1,
+          "okRuns": 0,
+          "problemRuns": 1,
+          "newItems": 0
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "arxiv-cs-lg",
+        "name": "arXiv cs.LG",
+        "kind": "preprint-server",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 3
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "boris-cherny",
+        "name": "Boris Cherny",
+        "kind": "practitioner-blog",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "chip-huyen",
+        "name": "Chip Huyen",
+        "kind": "practitioner-blog",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "deepmind-publications",
+        "name": "Google DeepMind publications",
+        "kind": "lab-blog",
+        "official": true,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 2
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "google-research-blog",
+        "name": "Google Research Blog",
+        "kind": "lab-blog",
+        "official": true,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 2
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "hf-daily-papers",
+        "name": "Hugging Face Daily Papers",
+        "kind": "paper-aggregator",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 2
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "karpathy-blog",
+        "name": "Andrej Karpathy (blog)",
+        "kind": "practitioner-blog",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "karpathy-github",
+        "name": "Andrej Karpathy (karpathy.github.io)",
+        "kind": "practitioner-blog",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "langchain-blog",
+        "name": "LangChain Blog",
+        "kind": "vendor-research",
+        "official": true,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 3
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "latent-space",
+        "name": "Latent Space",
+        "kind": "practitioner-blog",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 2
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "lilian-weng",
+        "name": "Lilian Weng (Lil'Log)",
+        "kind": "practitioner-blog",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "openai-research",
+        "name": "OpenAI Research",
+        "kind": "vendor-research",
+        "official": true,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 5
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "sebastian-raschka",
+        "name": "Sebastian Raschka (Ahead of AI)",
+        "kind": "practitioner-blog",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      },
+      {
+        "sourceId": "simon-willison",
+        "name": "Simon Willison's Weblog",
+        "kind": "practitioner-blog",
+        "official": false,
+        "trackedSince": "2026-12-20T06:00:00.000Z",
+        "current": {
+          "runs": 1,
+          "okRuns": 1,
+          "problemRuns": 0,
+          "newItems": 1
+        },
+        "prior": {
+          "runs": 0,
+          "okRuns": 0,
+          "problemRuns": 0,
+          "newItems": 0
+        },
+        "comparable": false
+      }
+    ],
+    "coverageNotes": [
+      "Tracked history starts 2026-12-20; the prior week (2026-12-12 to 2026-12-19) is not fully covered, so no week-over-week change is computed.",
+      "arXiv cs.CL: no successful collection this week (1 failed, blocked or changed-structure run(s)); its items may be missing."
+    ]
+  },
+  "items": [
+    {
+      "ref": "i1",
+      "itemId": "item_c8fe8af1-46d1-4a68-898b-9b3e1627f23a",
+      "versionId": "ver_51ba5ba1-eb5a-46fb-9061-38b5b86fc8ba",
+      "title": "[Synthetic] Evaluating LLM Agents with Deterministic Replay Harnesses",
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2612.90001v2",
+      "sourceIds": [
+        "arxiv-cs-ai",
+        "arxiv-cs-lg",
+        "hf-daily-papers"
+      ],
+      "official": false,
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "score": 72.6,
+      "role": "top_ranked",
+      "coveredIn": [
+        {
+          "workflowId": "daily-pulse",
+          "slot": "2026-12-20T06:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "ref": "i2",
+      "itemId": "item_a98356ca-e743-4b74-a774-3c0da5b9fa63",
+      "versionId": "ver_cbe1dee8-88dd-4b85-b322-7094ea31c630",
+      "title": "[Synthetic] Context Compression for Long-Running Coding Agents",
+      "type": "paper",
+      "url": "https://huggingface.co/papers/2612.90007",
+      "sourceIds": [
+        "hf-daily-papers"
+      ],
+      "official": false,
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "score": 71.1,
+      "role": "top_ranked",
+      "coveredIn": [
+        {
+          "workflowId": "daily-pulse",
+          "slot": "2026-12-20T06:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "ref": "i3",
+      "itemId": "item_329b36c5-c11b-4a4d-b3c5-3019f75183ef",
+      "versionId": "ver_97c461b5-4347-4eac-9838-385555562a69",
+      "title": "[Synthetic] Evaluating LLM Agents with Deterministic Replay Harness",
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2612.90006v1",
+      "sourceIds": [
+        "arxiv-cs-lg"
+      ],
+      "official": false,
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "score": 68.9,
+      "role": "top_ranked",
+      "coveredIn": [
+        {
+          "workflowId": "daily-pulse",
+          "slot": "2026-12-20T06:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "ref": "i4",
+      "itemId": "item_a66033e2-d9d1-40ba-a9af-d5f487dae5c0",
+      "versionId": "ver_33ec228d-c75b-4890-92f3-cd7a08198beb",
+      "title": "[Synthetic] Prompt Injection Resistance in Tool-Calling Agents",
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2612.90002v1",
+      "sourceIds": [
+        "arxiv-cs-ai"
+      ],
+      "official": false,
+      "publishedAt": "2026-12-17T09:30:00.000Z",
+      "score": 65.6,
+      "role": "top_ranked",
+      "coveredIn": [
+        {
+          "workflowId": "daily-pulse",
+          "slot": "2026-12-20T06:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "ref": "i5",
+      "itemId": "item_23a90867-57b8-42c8-a4ac-a0c8e1fe297a",
+      "versionId": "ver_e15d0034-3161-4c4a-b483-ef101fd675cf",
+      "title": "[Synthetic] Retrieval-Augmented Generation for Regression Test Selection",
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2612.90005v1",
+      "sourceIds": [
+        "arxiv-cs-lg"
+      ],
+      "official": false,
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "score": 63,
+      "role": "top_ranked",
+      "coveredIn": []
+    },
+    {
+      "ref": "i6",
+      "itemId": "item_03ed4f44-fa42-4319-850c-91d3288a52f2",
+      "versionId": "ver_bf6d6b22-ea75-4893-8c3a-4c4f60b68fb2",
+      "title": "[Synthetic] Evaluating LLM agents with simulated users",
+      "type": "research_post",
+      "url": "https://research.google/blog/synthetic-simulated-user-evals/",
+      "sourceIds": [
+        "google-research-blog"
+      ],
+      "official": true,
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "score": null,
+      "role": "post",
+      "coveredIn": []
+    },
+    {
+      "ref": "i7",
+      "itemId": "item_bdf270e3-4d0d-42ef-9db8-41b1bf967c97",
+      "versionId": "ver_b79bc9d6-6379-471f-86b6-3edfc9a19847",
+      "title": "[Synthetic] Notes on prompt caching in production",
+      "type": "engineering_post",
+      "url": "https://simonwillison.net/2026/Dec/19/synthetic-prompt-caching/?utm_source=feed",
+      "sourceIds": [
+        "simon-willison"
+      ],
+      "official": false,
+      "publishedAt": "2026-12-19T20:00:00.000Z",
+      "score": null,
+      "role": "post",
+      "coveredIn": []
+    },
+    {
+      "ref": "i8",
+      "itemId": "item_411524f3-d340-4ffe-bcff-b8b06e46571b",
+      "versionId": "ver_fe365940-1ab6-433b-b413-352a4c967412",
+      "title": "[Synthetic] Evaluating agent harnesses at scale",
+      "type": "research_post",
+      "url": "https://www.anthropic.com/research/synthetic-agent-eval-harness",
+      "sourceIds": [
+        "anthropic-engineering",
+        "anthropic-research"
+      ],
+      "official": true,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "score": null,
+      "role": "post",
+      "coveredIn": []
+    },
+    {
+      "ref": "i9",
+      "itemId": "item_9334b1d1-dec8-465e-9336-cdc881e78aa1",
+      "versionId": "ver_ae3931c2-fe19-487f-bd9f-c1ddb312ca30",
+      "title": "[Synthetic] Monitoring evaluations for agents",
+      "type": "research_post",
+      "url": "https://alignment.anthropic.com/2026/synthetic-monitor-evals/",
+      "sourceIds": [
+        "anthropic-alignment"
+      ],
+      "official": true,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "score": null,
+      "role": "post",
+      "coveredIn": []
+    },
+    {
+      "ref": "i10",
+      "itemId": "item_13cb2c28-3984-4d4a-9105-bf6f76253a5e",
+      "versionId": "ver_f57f79e8-700a-4d32-b1b8-67734d819eac",
+      "title": "[Synthetic] Long-context retrieval benchmarks",
+      "type": "research_post",
+      "url": "https://deepmind.google/research/publications/900002/",
+      "sourceIds": [
+        "deepmind-publications"
+      ],
+      "official": true,
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "score": null,
+      "role": "post",
+      "coveredIn": []
+    },
+    {
+      "ref": "i11",
+      "itemId": "item_d97f5e31-c703-4e5d-8518-239ecf089625",
+      "versionId": "ver_becd4a59-525d-458e-96d7-8961203429fb",
+      "title": "[Synthetic] Code review agents in practice",
+      "type": "engineering_post",
+      "url": "https://www.latent.space/p/synthetic-code-review-agents",
+      "sourceIds": [
+        "latent-space"
+      ],
+      "official": false,
+      "publishedAt": "2026-12-18T19:00:00.000Z",
+      "score": null,
+      "role": "post",
+      "coveredIn": []
+    },
+    {
+      "ref": "i12",
+      "itemId": "item_96fb6e5a-7f14-4e39-aa89-deea7dd01b20",
+      "versionId": "ver_cb1323b6-3fe0-4676-ac7e-de45da3ab879",
+      "title": "[Synthetic] Evaluating agent trajectories",
+      "type": "engineering_post",
+      "url": "https://www.langchain.com/blog/synthetic-agent-trajectories",
+      "sourceIds": [
+        "langchain-blog"
+      ],
+      "official": true,
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "score": null,
+      "role": "post",
+      "coveredIn": []
+    },
+    {
+      "ref": "i13",
+      "itemId": "item_ea7d0b60-0d60-4393-bc64-ac2343598925",
+      "versionId": "ver_f32dda94-140a-408c-b4fb-888360cead70",
+      "title": "[Synthetic] Measuring oversight of coding agents",
+      "type": "research_post",
+      "url": "https://openai.com/index/synthetic-oversight-of-agents",
+      "sourceIds": [
+        "openai-research"
+      ],
+      "official": true,
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "score": null,
+      "role": "post",
+      "coveredIn": []
+    }
+  ],
+  "keyDevelopments": [
+    {
+      "itemRef": "i5",
+      "alreadyReported": null
+    },
+    {
+      "itemRef": "i1",
+      "alreadyReported": "Daily Pulse 2026-12-20"
+    },
+    {
+      "itemRef": "i2",
+      "alreadyReported": "Daily Pulse 2026-12-20"
+    },
+    {
+      "itemRef": "i3",
+      "alreadyReported": "Daily Pulse 2026-12-20"
+    },
+    {
+      "itemRef": "i4",
+      "alreadyReported": "Daily Pulse 2026-12-20"
+    },
+    {
+      "itemRef": "i6",
+      "alreadyReported": null
+    },
+    {
+      "itemRef": "i8",
+      "alreadyReported": null
+    },
+    {
+      "itemRef": "i9",
+      "alreadyReported": null
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "t1",
+      "position": 1,
+      "title": "Recurring work on Agentic AI and orchestration",
+      "hypothesisClaimId": "claim_8e99cb29-4ade-46d5-b041-217c7b4e64c3",
+      "observationClaimIds": [
+        "claim_adcd91be-83b7-4e15-9e20-4ae52c8f00a0",
+        "claim_74e9dd5e-6346-47a0-86a1-a66adfe93f64",
+        "claim_b69489dd-2450-49aa-84c9-2b17e00af93c"
+      ],
+      "counterevidenceClaimIds": [],
+      "implicationClaimId": "claim_6d8093eb-1836-43d9-8db8-36de9bf129e3",
+      "watchNext": [
+        "Do later works on Agentic AI and orchestration report independent replications?"
+      ],
+      "maturity": "emerging_practice",
+      "maturityNote": null,
+      "evidenceStrength": "moderate",
+      "strengthNote": null,
+      "distinctWorks": 2,
+      "smallSample": true,
+      "changeFromPrevious": "unknown",
+      "supportingItemRefs": [
+        "i1",
+        "i3",
+        "i6"
+      ],
+      "contradictingItemRefs": []
+    },
+    {
+      "themeId": "t2",
+      "position": 2,
+      "title": "Recurring work on AI-assisted software development",
+      "hypothesisClaimId": "claim_a39be94c-cce7-411e-aa3d-3cdb45d023c2",
+      "observationClaimIds": [
+        "claim_7d37b483-5fdf-412a-bfcc-e4975a039fd2",
+        "claim_3735d843-152b-438f-805a-aba778ec1a25",
+        "claim_77bc4bd9-4afe-41b5-8b1f-ab6e662e6906"
+      ],
+      "counterevidenceClaimIds": [],
+      "implicationClaimId": "claim_a9dbcc9e-cc5d-4c26-a763-4deeb08cb0d4",
+      "watchNext": [
+        "Do later works on AI-assisted software development report independent replications?"
+      ],
+      "maturity": "emerging_practice",
+      "maturityNote": null,
+      "evidenceStrength": "moderate",
+      "strengthNote": null,
+      "distinctWorks": 3,
+      "smallSample": false,
+      "changeFromPrevious": "unknown",
+      "supportingItemRefs": [
+        "i2",
+        "i11",
+        "i13"
+      ],
+      "contradictingItemRefs": []
+    },
+    {
+      "themeId": "t3",
+      "position": 3,
+      "title": "Recurring work on Context engineering",
+      "hypothesisClaimId": "claim_8b52446e-d931-4317-ba1b-0bba14cbb9bd",
+      "observationClaimIds": [
+        "claim_d338effc-c9e3-4d34-bf62-0068f4a82773",
+        "claim_2a5e376f-4ea0-4659-a2ea-9838cad6fc2f"
+      ],
+      "counterevidenceClaimIds": [],
+      "implicationClaimId": "claim_108f44fc-2c52-4108-aa81-e1210b29917e",
+      "watchNext": [
+        "Do later works on Context engineering report independent replications?"
+      ],
+      "maturity": "emerging_practice",
+      "maturityNote": null,
+      "evidenceStrength": "weak",
+      "strengthNote": null,
+      "distinctWorks": 2,
+      "smallSample": true,
+      "changeFromPrevious": "unknown",
+      "supportingItemRefs": [
+        "i7",
+        "i10"
+      ],
+      "contradictingItemRefs": []
+    }
+  ],
+  "changes": [],
+  "learningPriorities": [
+    {
+      "text": "Study the cited items behind \"Recurring work on Agentic AI and orchestration\" and compare their evaluation setups.",
+      "themeIds": [
+        "t1"
+      ]
+    },
+    {
+      "text": "Study the cited items behind \"Recurring work on AI-assisted software development\" and compare their evaluation setups.",
+      "themeIds": [
+        "t2"
+      ]
+    },
+    {
+      "text": "Study the cited items behind \"Recurring work on Context engineering\" and compare their evaluation setups.",
+      "themeIds": [
+        "t3"
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Independent replications of the cited results."
+  ],
+  "suggestedReads": [
+    {
+      "itemRef": "i1",
+      "reason": "Among the highest-ranked items of the week (mock reason).",
+      "reasonSource": "model"
+    },
+    {
+      "itemRef": "i2",
+      "reason": "Among the highest-ranked items of the week (mock reason).",
+      "reasonSource": "model"
+    },
+    {
+      "itemRef": "i3",
+      "reason": "Among the highest-ranked items of the week (mock reason).",
+      "reasonSource": "model"
+    },
+    {
+      "itemRef": "i4",
+      "reason": "Among the highest-ranked items of the week (mock reason).",
+      "reasonSource": "model"
+    }
+  ],
+  "labCandidates": [
+    {
+      "title": "Recurring work on Agentic AI and orchestration",
+      "rationale": "Study the cited items behind \"Recurring work on Agentic AI and orchestration\" and compare their evaluation setups.",
+      "themeId": "t1",
+      "itemRefs": [
+        "i1",
+        "i3",
+        "i6"
+      ]
+    },
+    {
+      "title": "Recurring work on AI-assisted software development",
+      "rationale": "Study the cited items behind \"Recurring work on AI-assisted software development\" and compare their evaluation setups.",
+      "themeId": "t2",
+      "itemRefs": [
+        "i2",
+        "i11",
+        "i13"
+      ]
+    },
+    {
+      "title": "Recurring work on Context engineering",
+      "rationale": "Study the cited items behind \"Recurring work on Context engineering\" and compare their evaluation setups.",
+      "themeId": "t3",
+      "itemRefs": [
+        "i7",
+        "i10"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "claim_adcd91be-83b7-4e15-9e20-4ae52c8f00a0",
+      "role": "observation",
+      "text": "We propose a replay harness for LLM agent evaluation that records tool calls and replays them deterministically.",
+      "kind": "author_reported_result",
+      "verification": "supported",
+      "itemRefs": [
+        "i1"
+      ],
+      "evidenceIds": [
+        "ev_21bb4efde133c175"
+      ]
+    },
+    {
+      "claimId": "claim_74e9dd5e-6346-47a0-86a1-a66adfe93f64",
+      "role": "observation",
+      "text": "A different work with a confusingly similar title; must stay a separate record.",
+      "kind": "author_reported_result",
+      "verification": "supported",
+      "itemRefs": [
+        "i3"
+      ],
+      "evidenceIds": [
+        "ev_40466bb9bd420049"
+      ]
+    },
+    {
+      "claimId": "claim_b69489dd-2450-49aa-84c9-2b17e00af93c",
+      "role": "observation",
+      "text": "We describe an evaluation framework for LLM agents that uses simulated users to test multi-turn tool use.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "itemRefs": [
+        "i6"
+      ],
+      "evidenceIds": [
+        "ev_d5fe3d424078a3bd"
+      ]
+    },
+    {
+      "claimId": "claim_8e99cb29-4ade-46d5-b041-217c7b4e64c3",
+      "role": "hypothesis",
+      "text": "Work on Agentic AI and orchestration recurs across distinct tracked items this week.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "itemRefs": [
+        "i1",
+        "i3",
+        "i6"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "claimId": "claim_6d8093eb-1836-43d9-8db8-36de9bf129e3",
+      "role": "implication",
+      "text": "Worth following for engineering practice; this reading of the cited items is an interpretation.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "itemRefs": [
+        "i1",
+        "i3",
+        "i6"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "claimId": "claim_7d37b483-5fdf-412a-bfcc-e4975a039fd2",
+      "role": "observation",
+      "text": "We study context compression for coding agents that run for hours (synthetic fixture).",
+      "kind": "author_reported_result",
+      "verification": "supported",
+      "itemRefs": [
+        "i2"
+      ],
+      "evidenceIds": [
+        "ev_4bd042dafe1b33cd"
+      ]
+    },
+    {
+      "claimId": "claim_3735d843-152b-438f-805a-aba778ec1a25",
+      "role": "observation",
+      "text": "An interview about running AI code review agents on large codebases and how teams test them.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "itemRefs": [
+        "i11"
+      ],
+      "evidenceIds": [
+        "ev_cf6e3acdc868034a"
+      ]
+    },
+    {
+      "claimId": "claim_77bc4bd9-4afe-41b5-8b1f-ab6e662e6906",
+      "role": "observation",
+      "text": "We measure human oversight of agent-mediated research.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "itemRefs": [
+        "i13"
+      ],
+      "evidenceIds": [
+        "ev_b91aa073c98427f0"
+      ]
+    },
+    {
+      "claimId": "claim_a39be94c-cce7-411e-aa3d-3cdb45d023c2",
+      "role": "hypothesis",
+      "text": "Work on AI-assisted software development recurs across distinct tracked items this week.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "itemRefs": [
+        "i2",
+        "i11",
+        "i13"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "claimId": "claim_a9dbcc9e-cc5d-4c26-a763-4deeb08cb0d4",
+      "role": "implication",
+      "text": "Worth following for engineering practice; this reading of the cited items is an interpretation.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "itemRefs": [
+        "i2",
+        "i11",
+        "i13"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "claimId": "claim_d338effc-c9e3-4d34-bf62-0068f4a82773",
+      "role": "observation",
+      "text": "Prompt caching notes.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "itemRefs": [
+        "i7"
+      ],
+      "evidenceIds": [
+        "ev_5ba9d79380bbddc9"
+      ]
+    },
+    {
+      "claimId": "claim_2a5e376f-4ea0-4659-a2ea-9838cad6fc2f",
+      "role": "observation",
+      "text": "We introduce benchmarks for retrieval over long contexts in language models.",
+      "kind": "source_fact",
+      "verification": "supported",
+      "itemRefs": [
+        "i10"
+      ],
+      "evidenceIds": [
+        "ev_0924f9f10e44bb25"
+      ]
+    },
+    {
+      "claimId": "claim_8b52446e-d931-4317-ba1b-0bba14cbb9bd",
+      "role": "hypothesis",
+      "text": "Work on Context engineering recurs across distinct tracked items this week.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "itemRefs": [
+        "i7",
+        "i10"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "claimId": "claim_108f44fc-2c52-4108-aa81-e1210b29917e",
+      "role": "implication",
+      "text": "Worth following for engineering practice; this reading of the cited items is an interpretation.",
+      "kind": "interpretation",
+      "verification": "not_applicable",
+      "itemRefs": [
+        "i7",
+        "i10"
+      ],
+      "evidenceIds": []
+    }
+  ],
+  "sources": [
+    {
+      "evidenceId": "ev_21bb4efde133c175",
+      "itemRef": "i1",
+      "url": "https://arxiv.org/abs/2612.90001v2",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_4bd042dafe1b33cd",
+      "itemRef": "i2",
+      "url": "https://huggingface.co/papers/2612.90007",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_40466bb9bd420049",
+      "itemRef": "i3",
+      "url": "https://arxiv.org/abs/2612.90006v1",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_d5fe3d424078a3bd",
+      "itemRef": "i6",
+      "url": "https://research.google/blog/synthetic-simulated-user-evals/",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_5ba9d79380bbddc9",
+      "itemRef": "i7",
+      "url": "https://simonwillison.net/2026/Dec/19/synthetic-prompt-caching/?utm_source=feed",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_0924f9f10e44bb25",
+      "itemRef": "i10",
+      "url": "https://deepmind.google/research/publications/900002/",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_cf6e3acdc868034a",
+      "itemRef": "i11",
+      "url": "https://www.latent.space/p/synthetic-code-review-agents",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "evidenceId": "ev_b91aa073c98427f0",
+      "itemRef": "i13",
+      "url": "https://openai.com/index/synthetic-oversight-of-agents",
+      "access": "abstract_only",
+      "retrievedAt": "2026-12-20T06:00:00.000Z"
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "andrew-ng",
+      "status": "ok",
+      "health": null,
+      "newItems": 1,
+      "reason": null
+    },
+    {
+      "sourceId": "anthropic-alignment",
+      "status": "ok",
+      "health": null,
+      "newItems": 1,
+      "reason": null
+    },
+    {
+      "sourceId": "anthropic-engineering",
+      "status": "ok",
+      "health": null,
+      "newItems": 2,
+      "reason": null
+    },
+    {
+      "sourceId": "anthropic-research",
+      "status": "ok",
+      "health": null,
+      "newItems": 3,
+      "reason": null
+    },
+    {
+      "sourceId": "arxiv-cs-ai",
+      "status": "ok",
+      "health": null,
+      "newItems": 4,
+      "reason": null
+    },
+    {
+      "sourceId": "arxiv-cs-cl",
+      "status": "failed",
+      "health": null,
+      "newItems": 0,
+      "reason": null
+    },
+    {
+      "sourceId": "arxiv-cs-lg",
+      "status": "ok",
+      "health": null,
+      "newItems": 3,
+      "reason": null
+    },
+    {
+      "sourceId": "boris-cherny",
+      "status": "ok",
+      "health": null,
+      "newItems": 0,
+      "reason": null
+    },
+    {
+      "sourceId": "chip-huyen",
+      "status": "ok",
+      "health": null,
+      "newItems": 0,
+      "reason": null
+    },
+    {
+      "sourceId": "deepmind-publications",
+      "status": "ok",
+      "health": null,
+      "newItems": 2,
+      "reason": null
+    },
+    {
+      "sourceId": "google-research-blog",
+      "status": "ok",
+      "health": null,
+      "newItems": 2,
+      "reason": null
+    },
+    {
+      "sourceId": "hf-daily-papers",
+      "status": "ok",
+      "health": null,
+      "newItems": 2,
+      "reason": null
+    },
+    {
+      "sourceId": "karpathy-blog",
+      "status": "ok",
+      "health": null,
+      "newItems": 0,
+      "reason": null
+    },
+    {
+      "sourceId": "karpathy-github",
+      "status": "ok",
+      "health": null,
+      "newItems": 0,
+      "reason": null
+    },
+    {
+      "sourceId": "langchain-blog",
+      "status": "ok",
+      "health": null,
+      "newItems": 3,
+      "reason": null
+    },
+    {
+      "sourceId": "latent-space",
+      "status": "ok",
+      "health": null,
+      "newItems": 2,
+      "reason": null
+    },
+    {
+      "sourceId": "lilian-weng",
+      "status": "ok",
+      "health": null,
+      "newItems": 0,
+      "reason": null
+    },
+    {
+      "sourceId": "openai-research",
+      "status": "ok",
+      "health": null,
+      "newItems": 5,
+      "reason": null
+    },
+    {
+      "sourceId": "sebastian-raschka",
+      "status": "ok",
+      "health": null,
+      "newItems": 0,
+      "reason": null
+    },
+    {
+      "sourceId": "simon-willison",
+      "status": "ok",
+      "health": null,
+      "newItems": 1,
+      "reason": null
+    }
+  ],
+  "sections": [
+    {
+      "id": "glance",
+      "title": "Week at a glance"
+    },
+    {
+      "id": "developments",
+      "title": "Key developments"
+    },
+    {
+      "id": "themes",
+      "title": "Trends"
+    },
+    {
+      "id": "contradictions",
+      "title": "Contradictions and uncertainty"
+    },
+    {
+      "id": "changes",
+      "title": "Framework and tool changes, official deprecations"
+    },
+    {
+      "id": "maturity",
+      "title": "Maturity overview"
+    },
+    {
+      "id": "learning",
+      "title": "Learning priorities"
+    },
+    {
+      "id": "reads",
+      "title": "Suggested reads"
+    },
+    {
+      "id": "coverage",
+      "title": "Source coverage and methodology"
+    }
+  ],
+  "candidates": {
+    "evidenceItems": 13,
+    "scoutedThisRun": 0,
+    "unscoredRemaining": 0
+  },
+  "omissions": [],
+  "warnings": [],
+  "usageSummary": {
+    "paidCalls": 2,
+    "cacheHits": 0,
+    "committedCostMicros": 15554,
+    "actualCostMicros": 15554,
+    "inputTokens": 6626,
+    "outputTokens": 2232,
+    "uncertainReservations": 0,
+    "monthToDateCommittedMicros": 0,
+    "pricing": "synthetic"
+  }
+}

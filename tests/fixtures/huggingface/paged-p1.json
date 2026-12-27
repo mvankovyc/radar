@@ -1,0 +1,70 @@
+[
+ {
+  "paper": {
+   "id": "2612.90150",
+   "title": "[Synthetic] Paged paper 150",
+   "summary": "Synthetic fixture entry for pagination.",
+   "publishedAt": "2026-12-17T00:00:00.000Z",
+   "upvotes": 1,
+   "authors": [
+    {
+     "name": "Fixture Author"
+    }
+   ],
+   "submittedOnDailyAt": "2026-12-18T00:00:00.000Z"
+  },
+  "publishedAt": "2026-12-16T19:00:00.000Z",
+  "title": "[Synthetic] Paged paper 150"
+ },
+ {
+  "paper": {
+   "id": "2612.90151",
+   "title": "[Synthetic] Paged paper 151",
+   "summary": "Synthetic fixture entry for pagination.",
+   "publishedAt": "2026-12-17T00:00:00.000Z",
+   "upvotes": 1,
+   "authors": [
+    {
+     "name": "Fixture Author"
+    }
+   ],
+   "submittedOnDailyAt": "2026-12-18T00:00:00.000Z"
+  },
+  "publishedAt": "2026-12-16T19:00:00.000Z",
+  "title": "[Synthetic] Paged paper 151"
+ },
+ {
+  "paper": {
+   "id": "2612.90152",
+   "title": "[Synthetic] Paged paper 152",
+   "summary": "Synthetic fixture entry for pagination.",
+   "publishedAt": "2026-12-17T00:00:00.000Z",
+   "upvotes": 1,
+   "authors": [
+    {
+     "name": "Fixture Author"
+    }
+   ],
+   "submittedOnDailyAt": "2026-12-18T00:00:00.000Z"
+  },
+  "publishedAt": "2026-12-16T19:00:00.000Z",
+  "title": "[Synthetic] Paged paper 152"
+ },
+ {
+  "paper": {
+   "id": "2612.90153",
+   "title": "[Synthetic] Paged paper 153",
+   "summary": "Synthetic fixture entry for pagination.",
+   "publishedAt": "2026-12-17T00:00:00.000Z",
+   "upvotes": 1,
+   "authors": [
+    {
+     "name": "Fixture Author"
+    }
+   ],
+   "submittedOnDailyAt": "2026-12-18T00:00:00.000Z"
+  },
+  "publishedAt": "2026-12-16T19:00:00.000Z",
+  "title": "[Synthetic] Paged paper 153"
+ }
+]

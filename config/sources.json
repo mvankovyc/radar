@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv cs.AI",
+      "kind": "preprint-server",
+      "homepage": "https://arxiv.org/list/cs.AI/recent",
+      "adapter": "arxiv",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 1,
+      "topics": [],
+      "rateLimit": {
+        "group": "arxiv",
+        "minIntervalMs": 3000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 30000,
+      "maxItems": 400,
+      "approvedHosts": [
+        "export.arxiv.org"
+      ],
+      "licenseNotes": "arXiv API ToU: max 1 request / 3 s, single connection across all machines; metadata CC0; do not store or serve e-print content unless permitted.",
+      "lastVerifiedAt": "2026-12-22",
+      "params": {
+        "category": "cs.AI",
+        "pageSize": 100
+      }
+    },
+    {
+      "id": "arxiv-cs-lg",
+      "name": "arXiv cs.LG",
+      "kind": "preprint-server",
+      "homepage": "https://arxiv.org/list/cs.LG/recent",
+      "adapter": "arxiv",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 1,
+      "topics": [],
+      "rateLimit": {
+        "group": "arxiv",
+        "minIntervalMs": 3000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 30000,
+      "maxItems": 400,
+      "approvedHosts": [
+        "export.arxiv.org"
+      ],
+      "licenseNotes": "See arxiv-cs-ai.",
+      "lastVerifiedAt": "2026-12-22",
+      "params": {
+        "category": "cs.LG",
+        "pageSize": 100
+      }
+    },
+    {
+      "id": "arxiv-cs-cl",
+      "name": "arXiv cs.CL",
+      "kind": "preprint-server",
+      "homepage": "https://arxiv.org/list/cs.CL/recent",
+      "adapter": "arxiv",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 1,
+      "topics": [],
+      "rateLimit": {
+        "group": "arxiv",
+        "minIntervalMs": 3000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 30000,
+      "maxItems": 400,
+      "approvedHosts": [
+        "export.arxiv.org"
+      ],
+      "licenseNotes": "See arxiv-cs-ai.",
+      "lastVerifiedAt": "2026-12-22",
+      "params": {
+        "category": "cs.CL",
+        "pageSize": 100
+      }
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "Hugging Face Daily Papers",
+      "kind": "paper-aggregator",
+      "homepage": "https://huggingface.co/papers",
+      "adapter": "huggingface-daily",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 2,
+      "topics": [],
+      "rateLimit": {
+        "group": "huggingface",
+        "minIntervalMs": 1000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 200,
+      "approvedHosts": [
+        "huggingface.co"
+      ],
+      "licenseNotes": "Popularity (upvotes) is a secondary discovery signal only. Endpoint and query parameters from the Hub OpenAPI spec (GET /api/daily_papers); response fields from the official huggingface_hub client (list_daily_papers / PaperInfo), checked 2026-12-24. robots.txt: Allow /.",
+      "params": {
+        "maxDays": 8
+      },
+      "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison's Weblog",
+      "kind": "practitioner-blog",
+      "homepage": "https://simonwillison.net/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "simonwillison",
+        "minIntervalMs": 1000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 50,
+      "approvedHosts": [
+        "simonwillison.net"
+      ],
+      "licenseNotes": "Practitioner commentary: evidence tier 3-4. Store references and short excerpts only. Atom feed linked from the homepage (\"My Atom feed\"); entries carry summaries (long posts truncated). robots.txt disallows only /admin/ and /search/ for *.",
+      "params": {
+        "feedUrl": "https://simonwillison.net/atom/everything/",
+        "itemType": "engineering_post"
+      },
+      "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "openai-research",
+      "name": "OpenAI Research",
+      "kind": "vendor-research",
+      "homepage": "https://openai.com/news/research/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 1,
+      "topics": [],
+      "rateLimit": {
+        "group": "openai",
+        "minIntervalMs": 2000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 50,
+      "approvedHosts": [
+        "openai.com"
+      ],
+      "licenseNotes": "Official vendor research. Primary source for OpenAI research and technical claims. Store references and short excerpts only. Distinguish vendor-reported results from independently verified findings.",
+      "lastVerifiedAt": "2026-12-22",
+      "params": {
+        "feedUrl": "https://openai.com/news/rss.xml",
+        "itemType": "research_post",
+        "includeCategories": [
+          "Research",
+          "Safety and Alignment",
+          "Safety & Alignment",
+          "Engineering",
+          "Publication"
+        ],
+        "includeKeywords": [
+          "evaluation",
+          "evals",
+          "benchmark",
+          "testing",
+          "reliability",
+          "hallucination",
+          "reasoning",
+          "agents",
+          "agentic",
+          "tool calling",
+          "function calling",
+          "structured outputs",
+          "guardrails",
+          "prompt injection",
+          "red teaming",
+          "alignment",
+          "observability",
+          "inference",
+          "fine-tuning",
+          "distillation",
+          "model context protocol",
+          "MCP",
+          "SDK",
+          "API",
+          "system card",
+          "model card",
+          "human oversight"
+        ],
+        "categoryAliases": {
+          "Safety": "Safety and Alignment"
+        }
+      }
+    },
+    {
+      "id": "anthropic-research",
+      "name": "Anthropic Research",
+      "kind": "vendor-research",
+      "homepage": "https://www.anthropic.com/research",
+      "adapter": "html",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 1,
+      "topics": [],
+      "rateLimit": {
+        "group": "anthropic",
+        "minIntervalMs": 2000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 50,
+      "approvedHosts": [
+        "www.anthropic.com",
+        "anthropic.com"
+      ],
+      "licenseNotes": "Official vendor research. Primary source for Anthropic research and technical claims. Store references and short excerpts only. Respect robots.txt and applicable terms of use.",
+      "lastVerifiedAt": "2026-12-22",
+      "params": {
+        "indexUrl": "https://www.anthropic.com/research",
+        "itemType": "research_post",
+        "includePathPrefixes": [
+          "/research/"
+        ],
+        "excludePathPrefixes": [
+          "/research/team/"
+        ]
+      }
+    },
+    {
+      "id": "anthropic-alignment",
+      "name": "Anthropic Alignment Science Blog",
+      "kind": "vendor-research",
+      "homepage": "https://alignment.anthropic.com/",
+      "adapter": "html",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 1,
+      "topics": [],
+      "rateLimit": {
+        "group": "anthropic",
+        "minIntervalMs": 2000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 50,
+      "approvedHosts": [
+        "alignment.anthropic.com"
+      ],
+      "licenseNotes": "Official Anthropic alignment research blog. Primary source for AI alignment, model behaviour, safety and evaluation research. Store references and short excerpts only. Respect robots.txt and applicable terms of use.",
+      "lastVerifiedAt": "2026-12-22",
+      "params": {
+        "indexUrl": "https://alignment.anthropic.com/",
+        "itemType": "research_post",
+        "includePathPattern": "^/\\d{4}/[^/]+/(index\\.html)?$"
+      }
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy (blog)",
+      "kind": "practitioner-blog",
+      "homepage": "https://karpathy.bearblog.dev/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "karpathy-bearblog",
+        "minIntervalMs": 1000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 20,
+      "approvedHosts": [
+        "karpathy.bearblog.dev"
+      ],
+      "licenseNotes": "Researcher watchlist (PROJECT_SPEC, optional daily). Practitioner/researcher commentary: evidence tier 3-4. Store references and short excerpts only. Current blog; Atom feed linked from the homepage, full content. robots.txt allows / (disallows /hit, /upvote, /email).",
+      "params": {
+        "feedUrl": "https://karpathy.bearblog.dev/feed/",
+        "itemType": "engineering_post"
+      },
+      "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "karpathy-github",
+      "name": "Andrej Karpathy (karpathy.github.io)",
+      "kind": "practitioner-blog",
+      "homepage": "https://karpathy.github.io/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "karpathy-github",
+        "minIntervalMs": 1000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 20,
+      "approvedHosts": [
+        "karpathy.github.io"
+      ],
+      "licenseNotes": "Researcher watchlist (PROJECT_SPEC, optional daily). Practitioner/researcher commentary: evidence tier 3-4. Store references and short excerpts only. Older blog, still posted to in 2026 (microgpt, 2026-02-12). RSS icon on the homepage; full content (~0.9 MB feed). robots.txt: 404 (no rules).",
+      "params": {
+        "feedUrl": "https://karpathy.github.io/feed.xml",
+        "itemType": "engineering_post"
+      },
+      "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "chip-huyen",
+      "name": "Chip Huyen",
+      "kind": "practitioner-blog",
+      "homepage": "https://huyenchip.com/blog/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "huyenchip",
+        "minIntervalMs": 1000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 20,
+      "approvedHosts": [
+        "huyenchip.com"
+      ],
+      "licenseNotes": "Researcher watchlist (PROJECT_SPEC, optional daily). Practitioner/researcher commentary: evidence tier 3-4. Store references and short excerpts only. 'subscribe via RSS' on /blog/; full content. Newest post 2025-01-16 at verification, so usually empty. robots.txt: sitemap only.",
+      "params": {
+        "feedUrl": "https://huyenchip.com/feed.xml",
+        "itemType": "engineering_post"
+      },
+      "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "lilian-weng",
+      "name": "Lilian Weng (Lil'Log)",
+      "kind": "practitioner-blog",
+      "homepage": "https://lilianweng.github.io/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "lilianweng",
+        "minIntervalMs": 1000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 20,
+      "approvedHosts": [
+        "lilianweng.github.io"
+      ],
+      "licenseNotes": "Researcher watchlist (PROJECT_SPEC, optional daily). Practitioner/researcher commentary: evidence tier 3-4. Store references and short excerpts only. RSS icon on the homepage; summaries only. robots.txt allows everything.",
+      "params": {
+        "feedUrl": "https://lilianweng.github.io/index.xml",
+        "itemType": "engineering_post"
+      },
+      "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "sebastian-raschka",
+      "name": "Sebastian Raschka (Ahead of AI)",
+      "kind": "practitioner-blog",
+      "homepage": "https://magazine.sebastianraschka.com/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "raschka-substack",
+        "minIntervalMs": 1000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 20,
+      "approvedHosts": [
+        "magazine.sebastianraschka.com"
+      ],
+      "licenseNotes": "Researcher watchlist (PROJECT_SPEC, optional daily). Practitioner/researcher commentary: evidence tier 3-4. Store references and short excerpts only. Substack feed at /feed (standard Substack path; not linked visibly on the homepage), full content, ~2.6 MB. robots.txt disallows only account/action paths. The personal blog feed (sebastianraschka.com/rss_feed.xml) also exists; not added, to avoid announcement cross-posts of the same work.",
+      "params": {
+        "feedUrl": "https://magazine.sebastianraschka.com/feed",
+        "itemType": "engineering_post"
+      },
+      "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "boris-cherny",
+      "name": "Boris Cherny",
+      "kind": "practitioner-blog",
+      "homepage": "https://borischerny.com/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "borischerny",
+        "minIntervalMs": 1000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 20,
+      "approvedHosts": [
+        "borischerny.com"
+      ],
+      "licenseNotes": "Researcher watchlist (PROJECT_SPEC, optional daily). Practitioner/researcher commentary: evidence tier 3-4. Store references and short excerpts only. 'subscribe via RSS' on the homepage (Atom), full content. robots.txt: 404 (no rules).",
+      "params": {
+        "feedUrl": "https://borischerny.com/feed.xml",
+        "itemType": "engineering_post"
+      },
+      "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "langchain-blog",
+      "name": "LangChain Blog",
+      "kind": "vendor-research",
+      "homepage": "https://www.langchain.com/blog",
+      "adapter": "html",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "lastVerifiedAt": "2026-12-24",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "langchain",
+        "minIntervalMs": 2000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 20,
+      "approvedHosts": [
+        "www.langchain.com"
+      ],
+      "licenseNotes": "Vendor engineering blog (many authors, including Harrison Chase, who has no personal blog; user decision 2026-12-24 to collect the whole blog). Authorship is not machine-readable (JSON-LD author is 'LangChain Accounts'), so posts are not attributed to individuals. Vendor content about its own products: evidence tier 3-4. No RSS/Atom; HTML index with URL path rules and standard metadata (og:title, JSON-LD datePublished, description). robots.txt has no rules (sitemap only). Store references and short excerpts only.",
+      "params": {
+        "indexUrl": "https://www.langchain.com/blog",
+        "itemType": "engineering_post",
+        "includePathPrefixes": [
+          "/blog/"
+        ],
+        "maxDetailFetches": 25,
+        "minIndexLinks": 5
+      }
+    },
+    {
+      "id": "harrison-chase",
+      "name": "Harrison Chase",
+      "kind": "practitioner-blog",
+      "homepage": "https://www.langchain.com/blog/",
+      "adapter": "rss",
+      "enabled": false,
+      "integrationStatus": "unavailable",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "langchain",
+        "minIntervalMs": 1000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 20,
+      "approvedHosts": [
+        "www.langchain.com"
+      ],
+      "licenseNotes": "Researcher watchlist (PROJECT_SPEC, optional daily). No personal blog or feed (checked 2026-12-24). His posts are collected through the whole LangChain blog (source langchain-blog, user decision 2026-12-24); they cannot be attributed to him there because authorship is not machine-readable (JSON-LD/meta author 'LangChain Accounts'; bylines only in CSS-classed CMS markup). Social posts are not scraped.",
+      "params": {
+        "feedUrl": null,
+        "itemType": "engineering_post"
+      }
+    },
+    {
+      "id": "andrew-ng",
+      "name": "The Batch (DeepLearning.AI, Andrew Ng's letter)",
+      "kind": "practitioner-blog",
+      "homepage": "https://www.deeplearning.ai/the-batch",
+      "adapter": "html",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "daily"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "deeplearning-ai",
+        "minIntervalMs": 2000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 10,
+      "approvedHosts": [
+        "www.deeplearning.ai"
+      ],
+      "licenseNotes": "Researcher watchlist (PROJECT_SPEC, optional daily). Weekly newsletter; each issue opens with Andrew Ng's letter ('Dear friends'), followed by news summaries written by DeepLearning.AI staff (page meta author: 'Analytics DeepLearning.AI'). Commentary and secondary news: evidence tier 3-4, never a primary source for research claims. No RSS/Atom feed exists; HTML index with URL path rules and standard metadata (og:title, article:published_time, description). robots.txt allows * (it blocks AI training crawlers such as GPTBot/ClaudeBot; this tool is a user-directed, low-volume personal reader). Store references and short excerpts only.",
+      "params": {
+        "indexUrl": "https://www.deeplearning.ai/the-batch",
+        "itemType": "engineering_post",
+        "includePathPattern": "^/the-batch/issue-\\d+/?$",
+        "maxDetailFetches": 20,
+        "minIndexLinks": 3
+      },
+      "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "google-research-blog",
+      "name": "Google Research Blog",
+      "kind": "lab-blog",
+      "homepage": "https://research.google/blog/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "weekly"
+      ],
+      "priority": 2,
+      "topics": [],
+      "rateLimit": {
+        "group": "google-research",
+        "minIntervalMs": 2000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 50,
+      "approvedHosts": [
+        "research.google"
+      ],
+      "licenseNotes": "Weekly additional source (PROJECT_SPEC). First-party Google research blog: primary source for Google's own announcements; results are vendor-reported. Covers many fields beyond AI engineering, so relevance comes from the topic prefilter. Official RSS linked from the blog footer (research.google/blog/rss/). robots.txt allows * (sitemap only). Store references and short excerpts only.",
+      "lastVerifiedAt": "2026-12-25",
+      "params": {
+        "feedUrl": "https://research.google/blog/rss/",
+        "itemType": "research_post"
+      }
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "kind": "practitioner-blog",
+      "homepage": "https://www.latent.space/",
+      "adapter": "rss",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "weekly"
+      ],
+      "priority": 3,
+      "topics": [],
+      "rateLimit": {
+        "group": "latent-space",
+        "minIntervalMs": 2000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 30000,
+      "maxItems": 50,
+      "approvedHosts": [
+        "www.latent.space",
+        "latent.space"
+      ],
+      "licenseNotes": "Weekly additional source (PROJECT_SPEC). AI-engineering newsletter and podcast (Substack): practitioner commentary and interviews, evidence tier 3-4; the AINews issues summarize other sources and are discovery signals, not primary evidence. Feed at /feed (~1.2 MB, full content). robots.txt allows * except /api/. Store references and short excerpts only.",
+      "lastVerifiedAt": "2026-12-25",
+      "params": {
+        "feedUrl": "https://www.latent.space/feed",
+        "itemType": "engineering_post"
+      }
+    },
+    {
+      "id": "deepmind-publications",
+      "name": "Google DeepMind publications",
+      "kind": "lab-blog",
+      "homepage": "https://deepmind.google/research/publications/",
+      "adapter": "html",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "weekly"
+      ],
+      "priority": 2,
+      "topics": [],
+      "rateLimit": {
+        "group": "deepmind",
+        "minIntervalMs": 2000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 30,
+      "approvedHosts": [
+        "deepmind.google"
+      ],
+      "licenseNotes": "Weekly additional source (PROJECT_SPEC). First-party list of Google DeepMind publications (papers; venue status is not peer review unless stated). No feed for publications; HTML index with numeric-id URL path rule. robots.txt allows * (sitemap only). Store references and short excerpts only.",
+      "lastVerifiedAt": "2026-12-25",
+      "params": {
+        "indexUrl": "https://deepmind.google/research/publications/",
+        "itemType": "research_post",
+        "includePathPattern": "^/research/publications/\\d+/?$",
+        "maxDetailFetches": 30,
+        "minIndexLinks": 5
+      }
+    },
+    {
+      "id": "anthropic-engineering",
+      "name": "Anthropic Engineering",
+      "kind": "vendor-research",
+      "homepage": "https://www.anthropic.com/engineering",
+      "adapter": "html",
+      "enabled": true,
+      "integrationStatus": "verified",
+      "cadences": [
+        "weekly"
+      ],
+      "priority": 1,
+      "topics": [],
+      "rateLimit": {
+        "group": "anthropic",
+        "minIntervalMs": 2000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 20000,
+      "maxItems": 30,
+      "approvedHosts": [
+        "www.anthropic.com",
+        "anthropic.com"
+      ],
+      "licenseNotes": "Weekly additional source (PROJECT_SPEC). Official Anthropic engineering posts: primary source for Anthropic's own engineering practice; results are vendor-reported. No feed; the /engineering index links articles under /research/<slug> (also /engineering/<slug> if present). Posts also listed on /research are the same record (canonical URL dedupe). Shares the anthropic rate-limit group. robots.txt allows * (sitemap only). Store references and short excerpts only.",
+      "lastVerifiedAt": "2026-12-25",
+      "params": {
+        "indexUrl": "https://www.anthropic.com/engineering",
+        "itemType": "engineering_post",
+        "includePathPrefixes": [
+          "/research/",
+          "/engineering/"
+        ],
+        "excludePathPrefixes": [
+          "/research/team/"
+        ],
+        "maxDetailFetches": 30,
+        "minIndexLinks": 5
+      }
+    }
+  ]
+}

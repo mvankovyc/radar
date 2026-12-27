@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Europe/Prague",
+  "collection": {
+    "overlapHours": 48,
+    "dailyBackfillDays": 7,
+    "weeklyBackfillDays": 14,
+    "globalConcurrency": 5,
+    "maxRedirects": 3,
+    "maxResponseBytes": 10485760,
+    "retry": {
+      "maxAttempts": 3,
+      "baseDelayMs": 1000,
+      "maxDelayMs": 30000
+    }
+  },
+  "prefilter": {
+    "dailyCandidateCap": 300,
+    "explorationSample": 3,
+    "possibleDuplicateSimilarity": 0.85,
+    "maxAbstractChars": 2000
+  },
+  "scoring": {
+    "version": "score-v1",
+    "minKnownWeightPercent": 60,
+    "weights": {
+      "relevance": 30,
+      "novelty": 20,
+      "applicability": 25,
+      "evidence": 15,
+      "reproducibility": 10,
+      "community": 5
+    },
+    "thresholds": {
+      "deepDive": 80,
+      "daily": 65,
+      "archive": 45
+    }
+  },
+  "budget": {
+    "currency": "USD",
+    "monthlyCapMicros": 20000000,
+    "externalPaidToolsCapMicros": 0,
+    "liveEnabled": false,
+    "maxSchemaRepairsPerInvocation": 1,
+    "maxContentCorrectionsPerWorkflow": 1,
+    "workflows": {
+      "daily-pulse": {
+        "capMicros": 150000,
+        "maxRequests": 20,
+        "maxInputTokens": 160000,
+        "maxOutputTokens": 28000,
+        "deadlineSeconds": 600
+      },
+      "wednesday-deep-dive": {
+        "capMicros": 1000000,
+        "maxRequests": 7,
+        "maxInputTokens": 60000,
+        "maxOutputTokens": 15000,
+        "deadlineSeconds": 900
+      },
+      "weekly-intelligence": {
+        "capMicros": 1250000,
+        "maxRequests": 21,
+        "maxInputTokens": 260000,
+        "maxOutputTokens": 32000,
+        "deadlineSeconds": 900
+      },
+      "sunday-lab": {
+        "capMicros": 500000,
+        "maxRequests": 6,
+        "maxInputTokens": 70000,
+        "maxOutputTokens": 24000,
+        "deadlineSeconds": 600
+      }
+    }
+  },
+  "dailyPulse": {
+    "maxItems": 5,
+    "scoutBatchSize": 20,
+    "maxScoutBatches": 15,
+    "briefCandidates": 6,
+    "rankArticles": false,
+    "maxListedArticles": 100,
+    "scoutBriefMaxOutputTokens": 1800,
+    "scoutAbstractChars": 1200,
+    "maxWords": 900,
+    "leaseSeconds": 600
+  },
+  "deepDive": {
+    "windowDays": 7,
+    "fullTextAttempts": 3,
+    "maxEvidenceChars": 30000,
+    "maxUnitChars": 1200,
+    "maxStoredUnits": 80,
+    "maxWords": 2200,
+    "leaseSeconds": 1200,
+    "factCheckerMaxOutputTokens": 2000,
+    "fullText": {
+      "approvedHosts": [
+        "arxiv.org"
+      ],
+      "rateLimit": {
+        "group": "arxiv-web",
+        "minIntervalMs": 15000,
+        "maxConcurrent": 1
+      },
+      "timeoutMs": 30000
+    }
+  },
+  "weeklyIntelligence": {
+    "windowDays": 7,
+    "maxScoutBatches": 15,
+    "scoutBatchSize": 20,
+    "evidenceItems": 20,
+    "counterexampleItems": 4,
+    "maxPosts": 8,
+    "excerptChars": 900,
+    "factCheckerMaxOutputTokens": 2500,
+    "maxWords": 2000,
+    "leaseSeconds": 900
+  },
+  "sundayLab": {
+    "docs": {
+      "indexUrl": "https://code.claude.com/docs/llms.txt",
+      "pageBaseUrl": "https://code.claude.com/docs/en/",
+      "approvedHosts": ["code.claude.com"],
+      "rateLimit": { "group": "claude-code-docs", "minIntervalMs": 1000, "maxConcurrent": 1 },
+      "timeoutMs": 30000
+    },
+    "maxDocChars": 24000,
+    "maxSectionChars": 4000,
+    "theoryMinutes": 30,
+    "labMinutes": 30,
+    "minSupportedTheoryParagraphs": 3,
+    "educatorMaxOutputTokens": 4000,
+    "labDesignerMaxOutputTokens": 6000,
+    "factCheckerMaxOutputTokens": 2000,
+    "leaseSeconds": 600
+  },
+  "retention": {
+    "fetchLogDays": 90,
+    "feedDecisionDays": 90,
+    "roleCacheDays": 180,
+    "skippedRunDays": 30,
+    "uncitedEvidenceDays": 365
+  },
+  "hosting": {
+    "mode": "local"
+  },
+  "roles": {
+    "research-scout": {
+      "maxOutputTokensPerCall": 1500
+    },
+    "fact-checker": {
+      "maxOutputTokensPerCall": 2000
+    },
+    "research-analyst": {
+      "maxOutputTokensPerCall": 3000
+    },
+    "critical-reviewer": {
+      "maxOutputTokensPerCall": 1500
+    },
+    "technical-educator": {
+      "maxOutputTokensPerCall": 3000
+    },
+    "trend-analyst": {
+      "maxOutputTokensPerCall": 4000
+    },
+    "lab-designer": {
+      "maxOutputTokensPerCall": 3500
+    }
+  }
+}
