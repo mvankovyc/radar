@@ -1,0 +1,6 @@
+# Keep LF line endings on every checkout: report and site-data files are
+# checked against SHA-256 hashes, which a CRLF conversion would break.
+* text=auto eol=lf
+*.gz binary
+*.db binary
+*.png binary
