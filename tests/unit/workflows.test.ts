@@ -4,7 +4,8 @@ import { describe, expect, it } from 'vitest';
 
 /**
  * Static checks of the GitHub Actions files (docs/GITHUB_HOSTING.md): actions pinned to full commit
- * SHAs, explicit least-privilege permissions, no schedule enabled, and no workflow input or
+ * SHAs, explicit least-privilege permissions, schedules only on the four report workflows (user
+ * decision 2026-12-27), and no workflow input or
  * variable expanded inside a shell script (they reach scripts only through env, which is safe).
  */
 
@@ -33,13 +34,16 @@ function runScripts(text: string): string[] {
   return out;
 }
 
+/** The report workflows that run on a schedule, with their UTC times (docs/GITHUB_HOSTING.md). */
+const SCHEDULED: Record<string, string> = { 'daily.yml': '0 6 * * *', 'wednesday.yml': '30 6 * * 3', 'saturday.yml': '0 7 * * 6', 'sunday.yml': '0 7 * * 0' };
+
 describe('GitHub Actions workflows', () => {
   it('exist: the shared run, four workflows, health, and the Pages publish', () => {
     expect(FILES.map((f) => f.split(/[\\/]/).pop()).sort()).toEqual(['budget.yml', 'daily.yml', 'health.yml', 'pages.yml', 'run.yml', 'saturday.yml', 'sunday.yml', 'wednesday.yml']);
   });
 
   for (const file of FILES) {
-    it(`${file}: pinned actions, explicit permissions, no schedule, no expressions in scripts`, () => {
+    it(`${file}: pinned actions, explicit permissions, schedule only where allowed, no expressions in scripts`, () => {
       const text = readFileSync(file, 'utf8');
       for (const m of text.matchAll(/uses:\s*(\S+)/g)) {
         const ref = m[1] ?? '';
@@ -47,7 +51,13 @@ describe('GitHub Actions workflows', () => {
         expect(ref, `${file}: ${ref}`).toMatch(/^[A-Za-z0-9-]+\/[A-Za-z0-9._/-]+@[0-9a-f]{40}$/);
       }
       expect(text).toMatch(/^permissions:\s*\n\s+contents: read/m);
-      expect(text).not.toMatch(/^\s*schedule:/m);
+      const name = file.split(/[\\/]/).pop() ?? '';
+      if (SCHEDULED[name] === undefined) expect(text).not.toMatch(/^\s*schedule:/m);
+      else {
+        // One fixed weekly or daily time; a scheduled start has no inputs and runs live.
+        expect(text).toMatch(new RegExp(`^  schedule:\\n    - cron: '${SCHEDULED[name].replace(/\*/g, '\\*')}'`, 'm'));
+        expect(text).toContain("mode: ${{ inputs.mode || 'live' }}");
+      }
       expect(text).not.toMatch(/pull_request_target/);
       for (const line of runScripts(text)) expect(line, `${file}: ${line.trim()}`).not.toMatch(/\$\{\{/);
     });

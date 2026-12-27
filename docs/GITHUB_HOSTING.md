@@ -75,7 +75,8 @@ records each reservation before dispatch, and the save step runs on failure and 
 
 - `daily.yml`, `wednesday.yml`, `saturday.yml`, `sunday.yml`: each `workflow_dispatch` with inputs
   `mode` (`mock` default / `live`), `slot` (optional date), `max_cost` (optional, only lowers);
-  `schedule` lines present but commented out.
+  `schedule` lines enabled since 2026-12-27 (daily 06:00 UTC, Wednesday 06:30, Saturday and Sunday
+  07:00); a scheduled start has no inputs and runs `live`.
 - One `concurrency` group `radar` for all four, `cancel-in-progress: false`: never two runs at once
   (replaces the scheduler lock; per-slot leases stay).
 - Steps: check out `content` and `radar` (pinned to a tag or commit), `npm ci`, the offline
@@ -84,11 +85,15 @@ records each reservation before dispatch, and the save step runs on failure and 
 - Third-party actions pinned to full commit SHAs; `permissions: contents: write` only for the job
   that commits; no secrets in logs; `OPENAI_API_KEY` only in the run step.
 - Live runs require `budget.liveEnabled` in the private repository's `config/settings.json`
-  **and** the `live` input, and schedules stay commented out until the gate below is met.
+  **and** the `live` mode (the input, or a scheduled start).
 
 **Unattended paid mode gate (IMPLEMENTATION_PLAN, Phase 5 test evidence):** human audit and
-opted-in live quality evidence are required before unattended paid runs. They do not exist yet, so
-scheduled live runs stay disabled; manual live runs follow the usual per-run approval.
+opted-in live quality evidence are required before unattended paid runs. **User decision 2026-12-27:**
+schedules switched on before this gate is met (the human audit of 100 claims and held-out QA
+scenarios do not exist; release readiness in `npm run eval` stays "not ready"). The limits still
+apply on every run: the per-run caps, the $20 monthly cap, and the halt on an unreviewed overage. To
+stop the schedules: set `budget.liveEnabled` false in `mvankovyc/content` (runs then fail before any
+paid call) or comment out the `schedule` lines again.
 
 ## Sources from GitHub's servers
 

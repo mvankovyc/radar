@@ -1,6 +1,6 @@
 # Wednesday Deep Dive: started by hand (Actions > Wednesday Deep Dive > Run workflow). Mode trial is offline and free; live makes paid
-# OpenAI calls within the caps in config/settings.json. The schedule stays commented out: unattended
-# paid runs need the Phase 5 gate (human audit and live quality evidence; docs/GITHUB_HOSTING.md).
+# OpenAI calls within the caps in config/settings.json. Scheduled starts run live (user decision 2026-12-27,
+# ahead of the Phase 5 gate); to stop them, comment out the schedule again or set budget.liveEnabled false.
 name: Wednesday Deep Dive
 
 on:
@@ -19,8 +19,8 @@ on:
         description: 'Lower cost cap for this run in USD, e.g. 0.10 (empty = the configured cap)'
         type: string
         required: false
-  # schedule:
-  #   - cron: '30 6 * * 3'   # UTC (Europe/Prague winter time); disabled until the gate is met
+  schedule:
+    - cron: '30 6 * * 3'   # UTC; Prague time is 1 hour later in winter, 2 in summer
 
 permissions:
   contents: read
@@ -32,7 +32,7 @@ jobs:
     uses: ./.github/workflows/run.yml
     with:
       workflow: wednesday-deep-dive
-      mode: ${{ inputs.mode }}
+      mode: ${{ inputs.mode || 'live' }}   # a scheduled start has no inputs: live
       slot: ${{ inputs.slot }}
       max_cost: ${{ inputs.max_cost }}
     secrets:
