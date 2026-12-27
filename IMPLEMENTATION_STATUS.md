@@ -758,3 +758,8 @@ Phase 5 offline work (5a, 5b, 5c) is built. What remains needs a decision or pai
 Optional before Phase 4 (each needs approval): (0) Confirm the brief-v2 caveat fix live on tomorrow's scheduled-time Daily Pulse (about $0.006). (a) Educator prompt v3: answers as complete sentences, and keep every number's scope (model pair, bandwidth, condition) as stated in the cited claim. Those were the r4 omission causes; it cannot be judged with the mock. (b) A live Daily Pulse on fact-checker-v5. Note: the latest revision of the 2026-12-23 slot is r4 (`partial`); r3 (`published`) remains on disk as `reports/deep-dives/2026-12-23.r3.md`.
 
 Phase 4 remaining (each needs approval): (1) OpenReview adapter (design decision: which venues, which statuses); (2) a first live Saturday run (`weekly-intelligence --llm openai --max-cost 0.10`). With gpt-6-luna the plan is 2–4 calls; the worst case at the full token caps is $0.013 (70,000 in × $0.10/M + 12,000 out × $0.50/M); the expected cost is lower. Best after a week of daily runs so the baseline exists (2026-12-26 has none). Phase 5a (Sunday Lab) is now built and consumes `lab_candidates`.
+
+### First push (2026-12-27, user: "yes, do it")
+
+GITHUB_HOSTING "First push" steps 1-3 done: `hosting:prepare --out D:/Projects/radar-hosting` (38 report files, 24 site-data files, database as state sequence 1; content config `hosting.mode` hosted, `liveEnabled` false, curriculum included); code commit `9eb0d7d620be69cd450513a18038940a62a59c3b` pushed to `mvankovyc/radar` main; `mvankovyc/content` main `3da5d7b` and state `4eef78b` pushed. All three were empty before. Steps 4-7 (repository secret and variables, Pages, phone token, first trial runs) are user actions in GitHub; the PC stays in `local` mode.
+

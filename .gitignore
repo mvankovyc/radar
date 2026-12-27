@@ -3,8 +3,8 @@ coverage/
 .env
 .env.*
 !.env.example
-data/
-reports/
+/data/
+/reports/
 *.db
 *.db-journal
 *.db-wal
